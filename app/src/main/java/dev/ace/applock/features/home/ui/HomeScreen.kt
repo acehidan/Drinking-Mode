@@ -1,3 +1,4 @@
+
 package dev.ace.applock.features.home.ui
 
 import android.widget.Toast
@@ -201,15 +202,8 @@ private fun CasualScreen(
             fontSize = 20.sp,
             fontFamily = GothamFontFamily
         )
-        Text(
-            text = stringResource(id = R.string.casual_mode_subtitle),
-            color = Color(0xFF32CD32),
-            fontWeight = FontWeight.Bold,
-            fontSize = 20.sp,
-            fontFamily = GothamFontFamily
-        )
          Image(
-             painter = painterResource(id = R.drawable.casual_mode_illustration),
+             painter = painterResource(id = R.drawable.casual_mode),
              contentDescription = "Casual Mode Illustration",
              modifier = Modifier.size(400.dp)
          )
@@ -218,47 +212,46 @@ private fun CasualScreen(
             text = stringResource(id = R.string.casual_mode_description),
             fontWeight = FontWeight.Bold,
             fontSize = 24.sp,
-            modifier = Modifier.padding(horizontal = 32.dp),
+            modifier = Modifier.padding(horizontal = 16.dp),
             textAlign = TextAlign.Center,
             fontFamily = GothamFontFamily,
             lineHeight = 32.sp
         )
         Spacer(modifier = Modifier.weight(1f))
         
-        // Bottom Bar from original CasualScreen
+        // Bottom Bar
         Row(
             modifier = Modifier.fillMaxWidth(),
             verticalAlignment = Alignment.CenterVertically
         ) {
             Button(
-                onClick = onActivate,
-                shape = CircleShape,
-                colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF00A86B)),
+                onClick = onSwitchLockType,
+                shape = RoundedCornerShape(50),
+                border = BorderStroke(1.dp, Color.Black),
+                colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Black),
                 contentPadding = PaddingValues(vertical = 16.dp, horizontal = 24.dp)
-            )
-            {
-                Icon(
-                    painter = painterResource(id = R.drawable.nightlife),
-                    contentDescription = "Activate",
-                    tint = Color.White,
-                    modifier = Modifier.size(24.dp)
-                )
+            ) {
+                Text(text = "Switch")
                 Spacer(modifier = Modifier.width(8.dp))
-                Text(text = stringResource(id = R.string.activate_button), color = Color.White)
+                Icon(
+                    imageVector = Icons.Default.Refresh,
+                    contentDescription = "Switch Mode"
+                )
             }
 
             Spacer(modifier = Modifier.weight(1f))
 
             IconButton(
-                onClick = onSwitchLockType,
+                onClick = onActivate,
                 modifier = Modifier
                     .size(56.dp)
-                    .border(BorderStroke(1.dp, Color.Black), CircleShape)
+                    .background(Color(0xFF00A86B), CircleShape)
             ) {
                 Icon(
-                    imageVector = Icons.Default.Refresh,
-                    contentDescription = "Switch Mode",
-                    tint = Color.Black
+                    painter = painterResource(id = R.drawable.nightlife),
+                    contentDescription = "Activate",
+                    tint = Color.White,
+                    modifier = Modifier.size(24.dp)
                 )
             }
 
@@ -323,7 +316,7 @@ private fun SeriousModeScreen(
         )
         Spacer(modifier = Modifier.height(16.dp))
          Image(
-             painter = painterResource(id = R.drawable.hangover_cuate),
+             painter = painterResource(id = R.drawable.serious_mode),
              contentDescription = "Serious Mode Illustration",
              modifier = Modifier.size(400.dp)
          )
@@ -332,7 +325,7 @@ private fun SeriousModeScreen(
             text = stringResource(id = R.string.serious_mode_description),
             fontWeight = FontWeight.Bold,
             fontSize = 24.sp,
-            modifier = Modifier.padding(horizontal = 32.dp),
+            modifier = Modifier.padding(horizontal = 16.dp),
             textAlign = TextAlign.Center,
             fontFamily = GothamFontFamily,
             lineHeight = 32.sp
@@ -345,33 +338,33 @@ private fun SeriousModeScreen(
             verticalAlignment = Alignment.CenterVertically
         ) {
             Button(
-                onClick = onActivate,
+                onClick = onSwitchLockType,
                 shape = RoundedCornerShape(50),
-                colors = ButtonDefaults.buttonColors(containerColor = Color(0xFFF06262)),
+                border = BorderStroke(1.dp, Color.Black),
+                colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.Black),
                 contentPadding = PaddingValues(vertical = 16.dp, horizontal = 24.dp)
             ) {
-                Icon(
-                    painter = painterResource(id = R.drawable.nightlife),
-                    contentDescription = "Activate",
-                    tint = Color.White,
-                    modifier = Modifier.size(24.dp)
-                )
+                Text(text = "Switch")
                 Spacer(modifier = Modifier.width(8.dp))
-                Text(text = stringResource(id = R.string.activate_button), color = Color.White)
+                Icon(
+                    imageVector = Icons.Default.Refresh,
+                    contentDescription = "Switch Mode"
+                )
             }
 
             Spacer(modifier = Modifier.weight(1f))
 
             IconButton(
-                onClick = onSwitchLockType,
+                onClick = onActivate,
                 modifier = Modifier
                     .size(56.dp)
-                    .border(BorderStroke(1.dp, Color.Black), CircleShape)
+                    .background(Color(0xFFF06262), CircleShape)
             ) {
                 Icon(
-                    imageVector = Icons.Default.Refresh,
-                    contentDescription = "Switch Mode",
-                    tint = Color.Black
+                    painter = painterResource(id = R.drawable.sports_bar),
+                    contentDescription = "Activate",
+                    tint = Color.White,
+                    modifier = Modifier.size(24.dp)
                 )
             }
 

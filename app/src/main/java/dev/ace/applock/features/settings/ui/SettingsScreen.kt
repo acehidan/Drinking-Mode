@@ -1,6 +1,8 @@
 
 package dev.ace.applock.features.settings.ui
 
+import android.content.Intent
+import android.net.Uri
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -40,6 +42,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -55,6 +58,7 @@ import dev.ace.applock.ui.components.MenuBottomSheetContent
 fun SettingsScreen(navController: NavController) {
     var showBottomSheet by remember { mutableStateOf(false) }
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
+    val context = LocalContext.current
 
     Scaffold(
         modifier = Modifier.fillMaxSize(),
@@ -108,18 +112,12 @@ fun SettingsScreen(navController: NavController) {
                     SettingsRow(
                         icon = Icons.Default.Policy,
                         text = stringResource(id = R.string.settings_item_privacy_policy),
-                        onClick = { /* TODO */ }
+                        onClick = {
+                            val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://v0-drinking-mood-privacy-policy.vercel.app/"))
+                            context.startActivity(intent)
+                        }
                     )
-                    SettingsRow(
-                        icon = Icons.Default.Policy, // Using same icon as placeholder
-                        text = stringResource(id = R.string.settings_item_terms_conditions),
-                        onClick = { /* TODO */ }
-                    )
-                    SettingsRow(
-                        icon = Icons.Default.SupportAgent,
-                        text = stringResource(id = R.string.settings_item_customer_support),
-                        onClick = { navController.navigate(Screen.ContactSupport.route) }
-                    )
+
                 }
             }
 
@@ -202,4 +200,3 @@ private fun SettingsRow(
         }
     }
 }
-
