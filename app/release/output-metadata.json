@@ -4,15 +4,15 @@
     "type": "APK",
     "kind": "Directory"
   },
-  "applicationId": "dev.pranav.applock",
+  "applicationId": "dev.tnt.drinkingmood",
   "variantName": "release",
   "elements": [
     {
       "type": "SINGLE",
       "filters": [],
       "attributes": [],
-      "versionCode": 8,
-      "versionName": "1.5.1",
+      "versionCode": 12,
+      "versionName": "1.5.3",
       "outputFile": "app-release.apk"
     }
   ],

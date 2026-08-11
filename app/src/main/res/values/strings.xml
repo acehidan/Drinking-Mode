@@ -1,6 +1,6 @@
 
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
-    <string name="app_name">Drinking Mode</string>
+    <string name="app_name">Sober Shield</string>
     <string name="get_consult">Get Consult</string>
     <string name="casual_mode_title">This is Casual Mode</string>
     <string name="casual_mode_subtitle">(For light drinking)</string>
@@ -11,6 +11,10 @@
     <string name="activated_casual_mode_title">Casual Mode Activated.</string>
     <string name="activated_casual_mode_description">Have Fun Drinking\nwith your friends.</string>
     <string name="locked_button">LOCKED</string>
+    <string name="drinking_knowledge_label">Drinking Knowledge</string>
+    <string name="deactivate_casual_button">Deactivate Casual Mode</string>
+    <string name="deactivate_serious_button">Deactivate Serious Mode</string>
+    <string name="cannot_switch_mode_active">Cannot switch mode while it is active</string>
 
     <string name="serious_mode_title">This is Serious Mode.</string>
     <string name="serious_mode_description">Are You Going To\nDrink Heavily Alone?</string>
@@ -79,7 +83,7 @@
     <string name="secure_apps">Secure Your Apps</string>
     <string name="secure_apps_desc">Keep your private apps protected with advanced locking mechanisms</string>
     <string name="display_over_apps">Display Over Other Apps</string>
-    <string name="display_over_apps_desc">Drinking Mood needs permission to display over other apps to show the lock screen. Tap \'Next\' and enable the permission.</string>
+    <string name="display_over_apps_desc">Drinking Mode needs permission to display over other apps to show the lock screen. Tap \'Next\' and enable the permission.</string>
 
     <!-- AppIntroScreen -->
     <string name="notification_permission_required_desc">Notification permission is required for AppLock to function properly.</string>
@@ -328,4 +332,9 @@ Make sure you have Shizuku installed and enabled via ADB. Tap \'Next\' to grant 
     <string name="confirm_button">Confirm</string>
     <string name="enable_button">Enable</string>
     <string name="back_button_cd">Back</string>
+
+    <string name="accessibility_permission_dialog_message">Drinking Mode uses the Accessibility Service to detect when a locked app is opened, so it can be secured. This service is essential for the app to work correctly.</string>
+    <string name="accept">Accept</string>
+    <string name="decline">Decline</string>
+    <string name="accessibility_permission_declined_message">Accessibility permission is required to use this feature. Please enable it in settings to continue.</string>
 </resources>

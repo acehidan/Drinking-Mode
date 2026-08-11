@@ -1,3 +1,4 @@
+
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
@@ -7,20 +8,21 @@ plugins {
 }
 
 android {
-    namespace = "dev.ace.applock"
+    namespace = "dev.tnt.drinkingmood"
     // Builds with Canary Preview won't work on non-Canary devices
     // compileSdkPreview = "CANARY"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "dev.ace.applock"
+        applicationId = "dev.tnt.drinkingmood"
         minSdk = 26
         targetSdk = 36
         // targetSdkPreview = "CANARY"
-        versionCode = 8
-        versionName = "1.5.1"
+        versionCode = 12
+        versionName = "1.5.3"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        resourceConfigurations.addAll(listOf("en", "ar", "ko", "my", "zh", "ur"))
     }
 
     buildTypes {
@@ -31,6 +33,7 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
+
             signingConfig = signingConfigs.getByName("debug")
         }
     }
@@ -49,6 +52,12 @@ android {
     dependenciesInfo {
         includeInApk = false
         includeInBundle = false
+    }
+
+    bundle {
+        language {
+            enableSplit = false
+        }
     }
     kotlin.compilerOptions {
         jvmTarget.set(JvmTarget.JVM_17)

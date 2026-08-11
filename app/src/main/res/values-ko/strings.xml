@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
     <string name="app_name">음주 모드</string>
     <string name="get_consult">상담 받기</string>
     <string name="casual_mode_title">이것은 캐주얼 모드입니다.</string>
@@ -36,7 +36,7 @@
     <string name="menu_header_part1">"술에서 오는 자신감은 잠시 빌리는 것일 뿐입니다. "</string>
     <string name="menu_header_part2">진정한 자신감은 당신의 것입니다</string>
     <string name="menu_subtitle">음주 지식</string>
-    
+
     <string-array name="motivational_quotes">
         <item>"대학생의 절반 이상이 술에 취했을 때 기억을 잃은 경험이 있습니다"</item>
         <item>"괜찮지 않아도 괜찮습니다. 누군가에게 손을 내미는 것은 약함이 아니라 힘의 표시입니다"</item>
@@ -62,4 +62,251 @@
         <item>"더 무겁게 만들 수 있습니다"</item>
         <item>"친구에게 보내는 빠른 문자"</item>
     </string-array>
+
+    <string name="device_admin_description">승인되지 않은 사람이 앱을 삭제하는 것을 방지합니다.</string>
+    <string name="accessibility_service_description">앱 잠금이 보호된 앱이 열리는 것을 감지하고 비밀번호 확인을 표시할 수 있도록 허용합니다.</string>
+
+    <string name="unlock_to_disable_admin">관리자 권한을 비활성화하려면 비밀번호를 입력하세요.</string>
+    <string name="incorrect_pin_try_again">잘못된 PIN입니다. 다시 시도해 주세요.</string>
+    <string name="password_verified_admin">비밀번호가 확인되었습니다. 이제 관리자 권한을 비활성화할 수 있습니다.</string>
+    <string name="choose_app_detection">앱 감지 방법 선택</string>
+    <string name="app_detection_desc">보호된 앱이 실행될 때 앱 잠금이 감지하는 방식을 선택하세요.</string>
+    <string name="notif_perm">알림 권한</string>
+    <string name="notif_perm_desc">음주 모드는 정보를 유지하고 백그라운드에서 제대로 실행되기 위해 알림을 표시할 권한이 필요합니다. \'다음\'을 눌러 권한을 허용하세요.</string>
+    <string name="notif_perm_granted">사용 중인 Android 버전에서 알림 권한이 자동으로 부여되었습니다.</string>
+    <string name="welc_applock">음주 모드에 오신 것을 환영합니다</string>
+    <string name="welcome_desc">자신을 돌볼 수 있는 안전한 공간입니다. 설정을 시작하겠습니다.</string>
+    <string name="secure_apps">앱 보호</string>
+    <string name="secure_apps_desc">고급 잠금 메커니즘으로 개인 앱을 보호하세요.</string>
+    <string name="display_over_apps">다른 앱 위에 표시</string>
+    <string name="display_over_apps_desc">음주 모드는 잠금 화면을 표시하기 위해 다른 앱 위에 표시할 권한이 필요합니다. \'다음\'을 누르고 권한을 활성화하세요.</string>
+
+    <!-- AppIntroScreen -->
+    <string name="notification_permission_required_desc">앱 잠금이 제대로 작동하려면 알림 권한이 필요합니다.</string>
+    <string name="shizuku_permission_granted">Shizuku 권한이 부여되었습니다</string>
+    <string name="shizuku_permission_required_desc">고급 기능을 사용하려면 Shizuku 권한이 필요합니다.</string>
+    <string name="allow_display_over_other_apps">앱 잠금이 다른 앱 위에 표시되도록 허용해 주세요.</string>
+    <string name="disable_battery_optimization_title">배터리 최적화 비활성화</string>
+    <string name="disable_battery_optimization_desc">앱 잠금이 백그라운드에서 안정적으로 실행되도록 하려면 앱의 배터리 최적화를 비활성화해 주세요. \'다음\'을 눌러 설정을 엽니다.</string>
+    <string name="accessibility_service_title">접근성 서비스</string>
+    <string name="accessibility_service_card_desc">대부분의 장치에서 작동하는 표준 방법입니다. 접근성 권한이 필요합니다. 일부 제조사 기기에서는 약간의 지연이 발생할 수 있습니다.</string>
+    <string name="usage_stats_title">사용 정보</string>
+    <string name="usage_stats_card_desc">시스템 사용 통계를 활용하는 실험적인 방법입니다. 일부 장치에서 더 잘 작동합니다.</string>
+    <string name="shizuku_service_title">Shizuku 서비스</string>
+    <string name="shizuku_service_card_desc">더 나은 성능과 우수한 경험을 제공하는 고급 방법입니다. 핵심 기능은 Shizuku 앱이 설치되어 있어야 하며 ADB를 통해 활성화되어야 합니다.</string>
+    <string name="can_change_later_in_settings">나중에 설정에서 변경할 수 있습니다</string>
+    <string name="app_intro_accessibility_desc">
+앱 잠금이 제대로 작동하려면 접근성 서비스가 필요합니다.
+
+\"제한된 설정\" 메시지가 표시되면 수동으로 설정 > 앱 > 음주 모드 > 오른쪽 상단 메뉴로 이동하여 \"제한된 설정 허용\"을 누르세요.
+
+\'다음\'을 눌러 활성화하세요.
+    </string>
+    <string name="app_intro_usage_stats_title">사용 정보 접근 권한</string>
+    <string name="app_intro_usage_stats_desc">
+잠긴 앱이 실행되는 것을 감지하는 데 필요한 권한입니다.
+
+\"제한된 설정\" 메시지가 표시되면 수동으로 설정 > 앱 > 음주 모드 > 오른쪽 상단 메뉴로 이동하여 \"제한된 설정 허용\"을 누르세요.
+
+\'다음\'을 눌러 활성화하세요.</string>
+    <string name="app_intro_shizuku_desc">
+Shizuku는 시스템 앱 잠금 등과 같은 고급 기능을 제공합니다.
+
+Shizuku가 설치되어 있고 ADB를 통해 활성화되어 있는지 확인하세요. \'다음\'을 눌러 권한을 부여하세요.
+    </string>
+    <string name="app_intro_complete_privacy_title">설정이 완료되었습니다!</string>
+    <string name="app_intro_complete_privacy_desc">이것은 당신의 도구이며, 당신이 제어한다는 것을 기억하세요</string>
+    <string name="all_permissions_required">계속하려면 모든 권한이 필요합니다.</string>
+    <string name="next_button">다음</string>
+    <string name="get_started_button">시작하기</string>
+
+    <!-- New strings for App Selection Page -->
+    <string name="lets_build_safe_zone">당신의 안전 지대를 만들어 봅시다</string>
+    <string name="restrict_apps_description">\'음주 모드\'가 켜져 있을 때 어떤 앱을 제한하시겠습니까? 나중에 언제든지 변경할 수 있습니다.</string>
+    <string name="for_casual">캐주얼 모드용</string>
+    <string name="drinking_mode">음주 중</string>
+    <string name="add_button">추가</string>
+    <string name="most_people_restrict_this_app">대부분의 사람들이 이 앱을 제한합니다</string>
+
+    <!-- New strings for Menu -->
+    <string name="menu_header">“대학생의 절반 이상이 술에 취했을 때 기억을 잃은 경험이 있습니다”</string>
+
+    <!-- PasswordOverlayScreen -->
+    <string name="default_app_name">앱</string>
+    <string name="this_app">이 앱</string>
+    <string name="unlock_app_title">%1$s 잠금 해제</string>
+    <string name="confirm_biometric_subtitle">계속하려면 생체 인식을 확인하세요</string>
+    <string name="use_pin_button">PIN 사용</string>
+    <string name="enter_password_to_continue">계속하려면 비밀번호를 입력하세요</string>
+    <string name="biometric_authentication_cd">생체 인식 인증</string>
+
+    <!-- SetPasswordScreen -->
+    <string name="set_pin_to_continue_toast">계속하려면 PIN을 설정해 주세요</string>
+    <string name="authenticate_to_reset_pin_title">PIN을 재설정하려면 인증하세요</string>
+    <string name="use_device_pin_pattern_password_subtitle">장치 PIN, 패턴 또는 비밀번호를 사용하세요</string>
+    <string name="enter_current_pin_title">현재 PIN 입력</string>
+    <string name="confirm_pin_title">PIN 확인</string>
+    <string name="set_new_pin_title">새 PIN 설정</string>
+    <string name="create_pin_explanation">잠긴 앱을 보호하기 위해 PIN을 생성해 주세요. 잠긴 앱에 액세스하려고 할 때마다 이 PIN이 필요합니다.</string>
+    <string name="enter_current_pin_label">현재 PIN을 입력하세요</string>
+    <string name="confirm_new_pin_label">새 PIN을 확인하세요</string>
+    <string name="create_new_pin_label">새 PIN 생성</string>
+    <string name="tooltip_enter_current_pin">계속하려면 현재 PIN을 입력하세요</string>
+    <string name="tooltip_confirm_pin">확인을 위해 동일한 PIN을 다시 입력해 주세요</string>
+    <string name="tooltip_create_pin_min_length">4자리 이상의 PIN을 생성하세요</string>
+    <string name="information_cd">정보</string>
+    <string name="pins_dont_match_error">PIN이 일치하지 않습니다. 다시 시도해 주세요.</string>
+    <string name="pin_min_length_error">PIN은 4자리 이상이어야 합니다</string>
+    <string name="re_enter_new_pin_confirm_label">확인을 위해 새 PIN을 다시 입력하세요</string>
+    <string name="reset_using_device_password_button">장치 비밀번호를 사용하여 재설정</string>
+    <string name="cancel_button">취소</string>
+    <string name="start_over_button">처음부터 시작</string>
+    <string name="password_set_successfully_toast">비밀번호가 성공적으로 설정되었습니다</string>
+
+    <!-- MainScreen -->
+    <string name="main_screen_anti_uninstall_log">삭제 방지가 활성화되었습니다</string>
+    <string name="main_screen_shizuku_not_available_toast">Shizuku를 사용할 수 없습니다. Shizuku를 설치하고 구성해 주세요.</string>
+    <string name="main_screen_overlay_permission_dialog_title">오버레이 권한 필요</string>
+    <string name="main_screen_overlay_permission_dialog_text">설정에서 앱이 오버레이를 그릴 수 있도록 권한을 부여해 주세요. 앱이 잠금 화면을 표시하는 데 필요합니다.</string>
+    <string name="main_screen_overlay_permission_open_settings_button">설정 열기</string>
+    <string name="main_screen_shizuku_manual_permission_toast">Shizuku 권한을 수동으로 부여해 주세요</string>
+    <string name="main_screen_device_admin_explanation">앱 잠금은 삭제를 방지하기 위해 기기 관리자 권한이 필요합니다. 장치의 기능에는 영향을 미치지 않습니다.</string>
+    <string name="main_screen_app_protection_cd">앱 보호</string>
+    <string name="main_screen_settings_cd">설정</string>
+    <string name="main_screen_loading_applications_text">애플리케이션 불러오는 중…</string>
+    <string name="main_screen_search_apps_placeholder">앱 검색</string>
+    <string name="main_screen_search_cd">검색</string>
+    <string name="main_screen_empty_search_title">검색된 앱이 없습니다</string>
+    <string name="main_screen_empty_search_subtitle">검색어를 조정해 보세요</string>
+
+    <!-- SettingsScreen -->
+    <string name="settings_screen_title">설정</string>
+    <string name="settings_screen_back_cd">뒤로</string>
+    <string name="settings_screen_permission_required_dialog_title">권한 필요</string>
+    <string name="settings_screen_permission_required_dialog_text">삭제 방지 기능을 활성화하려면 기기 관리자와 접근성 서비스라는 두 가지 권한이 필요합니다. 이는 무단 삭제를 방지하고 강력한 보호를 보장하기 위해 필요합니다. 이 권한을 부여하시겠습니까?</string>
+    <string name="settings_screen_permission_required_proceed_button">진행</string>
+    <string name="settings_screen_device_admin_dialog_title">기기 관리자 권한</string>
+    <string name="settings_screen_device_admin_dialog_text">음주 모드는 무단 삭제를 방지하기 위해 기기 관리자 권한이 필요합니다. 다음 화면에서 이 권한을 부여해 주세요. 이는 장치의 정상적인 기능에 영향을 미치지 않습니다.</string>
+    <string name="settings_screen_device_admin_grant_button">권한 부여</string>
+    <string name="settings_screen_accessibility_dialog_title">접근성 서비스 권한</string>
+    <string name="settings_screen_accessibility_dialog_text">음주 모드는 앱 삭제 시도를 모니터링하고 기기 관리자가 비활성화된 경우 다시 활성화하기 위해 접근성 서비스 권한도 필요합니다. 이를 통해 삭제 방지 기능이 효과적으로 유지됩니다. 설정에서 음주 모드의 접근성 서비스를 활성화해 주세요.</string>
+    <string name="settings_screen_accessibility_open_settings_button">설정 열기</string>
+    <string name="settings_screen_lock_screen_customization_title">잠금 화면 사용자 지정</string>
+    <string name="settings_screen_max_brightness_title">최대 밝기</string>
+    <string name="settings_screen_max_brightness_desc">선명도를 위해 잠금 화면을 최대 밝기로 표시합니다</string>
+    <string name="settings_screen_biometric_auth_title">생체 인식 인증</string>
+    <string name="settings_screen_biometric_auth_desc">사용 가능한 경우 지문 또는 얼굴 인식을 사용합니다</string>
+    <string name="settings_screen_biometric_auth_unavailable">이 장치에서는 생체 인식 인증을 사용할 수 없습니다.</string>
+    <string name="settings_screen_auto_prompt_biometric_title">생체 인식 자동 요청</string>
+    <string name="settings_screen_auto_prompt_biometric_desc">잠금 화면에서 생체 인식 인증을 자동으로 요청합니다</string>
+    <string name="settings_screen_app_locking_behavior_title">앱 잠금 동작</string>
+    <string name="settings_screen_unlock_behavior_title">잠금 해제 동작</string>
+    <string name="settings_screen_unlock_behavior_desc">잠금 해제로 인해 앱이 다시 시작되는 경우 이 옵션을 비활성화하세요</string>
+    <string name="settings_screen_unlock_behavior_option_close">잠금 화면 닫기</string>
+    <string name="settings_screen_unlock_behavior_option_launch">잠금 화면을 닫고 앱 실행</string>
+    <string name="settings_screen_auto_unlock_title">자동 잠금 해제</string>
+    <string name="settings_screen_auto_unlock_desc">올바른 PIN을 입력하면 즉시 앱 잠금을 해제합니다</string>
+    <string name="settings_screen_unlock_duration_title">잠금 해제 유지 시간</string>
+    <string name="settings_screen_unlock_duration_desc">처음 잠금을 해제한 후 설정된 시간 동안 앱을 잠금 해제 상태로 유지합니다</string>
+    <string name="settings_screen_unlock_duration_dialog_title">잠금 해제 유지 시간 설정</string>
+    <string name="settings_screen_unlock_duration_dialog_desc">처음 잠금을 해제한 후 이 시간 동안 앱이 잠금 해제 상태로 유지됩니다. 비활성화하려면 0초를 선택하세요.</string>
+    <string name="settings_screen_unlock_duration_dialog_seconds_suffix">초</string>
+    <string name="settings_screen_security_title">보안</string>
+    <string name="settings_screen_change_pin_title">PIN 변경</string>
+    <string name="settings_screen_change_pin_desc">현재 PIN을 업데이트합니다</string>
+    <string name="settings_screen_anti_uninstall_title">삭제 방지 보호</string>
+    <string name="settings_screen_anti_uninstall_desc">음주 모드의 무단 삭제를 방지합니다</string>
+    <string name="settings_screen_haptic_feedback_title">햅틱 피드백</string>
+    <string name="settings_screen_haptic_feedback_desc">키를 누를 때 햅틱 피드백을 비활성화합니다</string>
+    <string name="settings_screen_backend_implementation_title">백엔드 구현</string>
+    <string name="settings_screen_backend_implementation_desc">앱 잠금이 포그라운드 앱을 감지하는 데 사용하는 방법을 선택하세요</string>
+    <string name="settings_screen_backend_implementation_accessibility_title">접근성 서비스</string>
+    <string name="settings_screen_backend_implementation_accessibility_desc">표준 방법입니다. 일부 제조사 기기에서는 약간의 지연이 발생할 수 있습니다.</string>
+    <string name="settings_screen_backend_implementation_usage_stats_title">사용 정보</string>
+    <string name="settings_screen_backend_implementation_usage_stats_desc">실험적인 방법입니다. 일부 장치에서 더 잘 작동합니다.</string>
+    <string name="settings_screen_backend_implementation_shizuku_title">Shizuku</string>
+    <string name="settings_screen_backend_implementation_shizuku_desc">고급 방법입니다. ADB를 통한 Shizuku 설정이 필요합니다.</string>
+    <string name="settings_screen_backend_implementation_shizuku_unavailable">Shizuku를 사용할 수 없거나 권한이 거부되었습니다.</string>
+    <string name="settings_screen_backend_implementation_shizuku_experimental_title">Shizuku 실험적 기능</string>
+    <string name="settings_screen_backend_implementation_shizuku_experimental_desc">Shizuku 백엔드에 대한 실험적 기능을 활성화합니다(예: 특정 활동 잠금). 불안정할 수 있습니다.</string>
+    <string name="settings_screen_about_title">정보</string>
+    <string name="settings_screen_developer_title">개발자</string>
+    <string name="settings_screen_developer_name">Pranav Purwar</string>
+    <string name="settings_screen_source_code_title">소스 코드</string>
+    <string name="settings_screen_source_code_desc">GitHub에서 소스 코드 보기</string>
+    <string name="text_difficulty_header">진지한 모드 설정</string>
+    <string name="text_difficulty_body">앱 잠금을 해제하기 위해 통과해야 하는 게임과 난이도를 선택하세요. 취했을 때는 멈출 수 있을 만큼 어렵게, 하지만 술이 깼을 때는 통과할 수 있게 설정하세요.</string>
+
+    <!-- AppLockUtils.kt -->
+    <string name="utils_battery_ignore_toast">앱이 배터리 최적화를 무시하도록 허용해 주세요.</string>
+    <string name="utils_battery_specific_settings_not_found_toast">특정 설정을 찾을 수 없습니다. 배터리 제한에서 앱을 제거해 주세요.</string>
+    <string name="utils_battery_settings_not_found_toast">배터리 설정을 열 수 없습니다.</string>
+    <string name="utils_usage_permission_error_log">사용 권한 확인 오류: </string>
+
+    <!-- ShizukuPermissionDialog.kt -->
+    <string name="shizuku_permission_dialog_title">Shizuku 권한 부여</string>
+    <string name="shizuku_permission_dialog_text_1">Shizuku 모드를 활성화했지만, 앱이 제대로 작동하려면 추가 권한이 필요합니다.</string>
+    <string name="dialog_text_press_grant_permission_to_open_settings">\'권한 부여\'를 눌러 설정을 열고 필요한 권한을 부여하세요.</string>
+    <string name="grant_permission_button">권한 부여</string>
+    <string name="open_settings_button">설정 열기</string>
+
+    <!-- DeviceAdminPermissionDialog.kt -->
+    <string name="device_admin_permission_dialog_title">기기 관리자 권한 필요</string>
+    <string name="device_admin_permission_dialog_text">삭제 방지 모드를 활성화했습니다. 앱을 보호하려면 기기 관리자 권한이 필요합니다.</string>
+
+    <!-- AntiUninstallAccessibilityPermissionDialog.kt -->
+    <string name="anti_uninstall_accessibility_permission_dialog_title">접근성 권한 필요</string>
+    <string name="anti_uninstall_accessibility_permission_dialog_text">삭제 방지 모드를 활성화했지만, 이를 강제하려면 접근성 권한이 필요합니다.</string>
+
+    <!-- AdminPasswordVerificationDialog.kt -->
+    <string name="admin_password_verification_dialog_title">비밀번호 확인 필요</string>
+    <string name="admin_password_verification_dialog_text">관리자 권한을 비활성화하려면 앱 잠금 비밀번호를 입력하세요.</string>
+    <string name="password_label">비밀번호</string>
+    <string name="password_empty_error">비밀번호는 비워 둘 수 없습니다</string>
+    <string name="incorrect_password_error">잘못된 비밀번호</string>
+    <string name="verify_button">확인</string>
+
+    <!-- AccessibilityServiceGuideDialog.kt -->
+    <string name="accessibility_guide_dialog_title">접근성 서비스 활성화</string>
+    <string name="accessibility_guide_dialog_text_1">앱 잠금이 보호된 앱이 실행되는 것을 감지하려면 접근성 권한이 필요합니다.</string>
+    <string name="accessibility_guide_dialog_text_2">다음 단계를 따라주세요:</string>
+    <string name="accessibility_guide_dialog_text_3">
+1. 아래의 \'설정 열기\'를 누릅니다
+
+2. 스위치를 켬(ON)으로 전환합니다
+
+3. 확인 대화 상자에서 \'허용\'을 누릅니다.
+    </string>
+    <string name="accessibility_guide_open_settings_button">설정 열기</string>
+    <string name="settings_screen_about_and_support_title">정보 및 지원</string>
+    <string name="settings_screen_unlock_duration_summary_minutes">%1$d분</string>
+    <string name="settings_screen_unlock_duration_summary_immediate">즉시 잠금</string>
+    <string name="settings_screen_biometric_auth_desc_available">지문 또는 얼굴 인식을 사용하여 앱 잠금을 해제합니다</string>
+    <string name="settings_screen_biometric_auth_desc_unavailable">생체 인식 인증이 설정되지 않았거나 사용할 수 없습니다.</string>
+    <string name="settings_screen_shizuku_permission_granted">Shizuku 권한이 부여되었습니다</string>
+    <string name="settings_screen_shizuku_permission_required_desc">고급 기능을 사용하려면 Shizuku 권한이 필요합니다.</string>
+    <string name="settings_screen_shizuku_not_running_toast">Shizuku가 실행 중이 아닙니다</string>
+    <string name="settings_screen_usage_permission_toast">사용 정보 접근 권한을 부여해 주세요.</string>
+    <string name="settings_screen_unlock_duration_dialog_description_new">PIN 입력 후 앱이 잠금 해제 상태로 유지될 시간을 선택하세요:</string>
+    <string name="settings_screen_unlock_duration_dialog_option_immediate">즉시 잠금</string>
+    <string name="settings_screen_unlock_duration_dialog_option_minute">%1$d분</string>
+    <string name="settings_screen_unlock_duration_dialog_option_hour">1시간</string>
+    <string name="settings_screen_permission_required_dialog_text_1">삭제 방지 보호를 활성화하려면 앱 잠금에 두 가지 권한이 필요합니다:</string>
+    <string name="settings_screen_permission_required_dialog_text_2">1. 기기 관리자 - 삭제 방지\n2. 접근성 서비스 - 앱 사용 모니터링\n\n이 권한들은 본인 모르게 앱이 삭제되는 것을 방지합니다.</string>
+    <string name="settings_screen_device_admin_dialog_text_1">앱 잠금은 삭제를 방지하기 위해 기기 관리자 권한이 필요합니다.</string>
+    <string name="settings_screen_device_admin_dialog_text_2">이 권한을 통해 앱은 다음을 수행할 수 있습니다:\n• 본인 삭제 방지\n• 앱 잠금 설정 보호\n\n장치의 정상적인 기능에는 영향을 미치지 않습니다.</string>
+    <string name="settings_screen_accessibility_dialog_text_1">앱 잠금은 앱 사용을 모니터링하기 위해 접근성 서비스 권한이 필요합니다.</string>
+    <string name="settings_screen_accessibility_dialog_text_2">이 권한을 통해 앱은 다음을 수행할 수 있습니다:\n• 앱이 열릴 때 감지\n• 필요할 때 잠금 화면 표시\n• 원활한 앱 보호 제공</string>
+    <string name="settings_screen_accessibility_dialog_text_3">개인 정보는 보호되며, 어떠한 데이터도 수집되거나 공유되지 않습니다.</string>
+    <string name="settings_screen_backend_implementation_shizuku_advanced">고급</string>
+    <string name="settings_screen_fallback_selection_dialog_title">대체 방법 선택</string>
+    <string name="settings_screen_fallback_selection_dialog_desc">기본 방법이 실패할 경우 사용할 대체 방법을 선택하세요:</string>
+    <string name="confirm_button">확인</string>
+    <string name="enable_button">활성화</string>
+    <string name="back_button_cd">뒤로</string>
+
+    <string name="accessibility_permission_dialog_message">음주 모드는 잠긴 앱이 열리는 것을 감지하고 보호하기 위해 접근성 서비스를 사용합니다. 이 서비스는 앱이 올바르게 작동하는 데 필수적입니다.</string>
+    <string name="accept">허용</string>
+    <string name="decline">거부</string>
+    <string name="accessibility_permission_declined_message">이 기능을 사용하려면 접근성 권한이 필요합니다. 계속하려면 설정에서 활성화해 주세요.</string>
 </resources>

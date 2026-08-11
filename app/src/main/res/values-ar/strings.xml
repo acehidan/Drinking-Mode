@@ -1,6 +1,325 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="app_name">قفل التطبيقات</string>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="app_name">Sober Shield</string>
+    <string name="get_consult">احصل على استشارة</string>
+    <string name="casual_mode_title">هذا هو الوضع العادي</string>
+    <string name="casual_mode_subtitle">(للشرب الخفيف)</string>
+    <string name="casual_mode_description">حفلة؟ احتفل مع أحبائك..</string>
+    <string name="change_button">تغيير</string>
+    <string name="activate_button">تفعيل</string>
+
+    <string name="activated_casual_mode_title">تم تفعيل الوضع العادي.</string>
+    <string name="activated_casual_mode_description">استمتع بوقتك\nمع أصدقائك.</string>
+    <string name="locked_button">مقفل</string>
+
+    <string name="serious_mode_title">هذا هو الوضع الجدي.</string>
+    <string name="serious_mode_description">هل تنوي الشرب\nبكثرة بمفردك؟</string>
+    <string name="activated_serious_mode_title">تم تفعيل الوضع الجدي.</string>
+    <string name="activated_serious_mode_description">اشرب بوعي، وابقَ آمناً.</string>
+
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_section_safety">الأمان</string>
+    <string name="settings_item_change_pin">تغيير رمز PIN</string>
+    <string name="settings_item_test_difficulty">صعوبة الاختبار</string>
+    <string name="settings_section_account">الحساب</string>
+    <string name="settings_item_privacy_policy">سياسة الخصوصية</string>
+    <string name="settings_item_terms_conditions">الشروط والأحكام</string>
+    <string name="settings_item_customer_support">دعم العملاء</string>
+    <string name="settings_section_in_app">داخل التطبيق</string>
+    <string name="settings_item_languages">اللغات</string>
+
+    <string name="menu_home">الرئيسية</string>
+    <string name="menu_app_list">قائمة التطبيقات</string>
+    <string name="menu_community">المجتمع</string>
+    <string name="menu_coming_soon">قريباً</string>
+    <string name="menu_settings">الإعدادات</string>
+    <string name="menu_header_part1">"الثقة الناتجة عن الكحول هي مجرد استعارة. "</string>
+    <string name="menu_header_part2">الثقة الحقيقية هي ملكك وحدك</string>
+    <string name="menu_subtitle">معلومات عن الشرب</string>
+
+    <string-array name="motivational_quotes">
+        <item>"أكثر من نصف طلاب الجامعات تعرضوا لفقدان الذاكرة (Blackouts) أثناء السكر"</item>
+        <item>"لا بأس بأن لا تكون بخير. طلب المساعدة هو علامة قوة وليس ضعفاً"</item>
+        <item>"أحياناً نشرب لنشعر بالتواصل. محادثة حقيقية، حتى لو كانت قصيرة، فعالة أكثر بكثير"</item>
+        <item>"الثقة الناتجة عن الكحول هي مجرد استعارة. الثقة الحقيقية هي ملكك وحدك"</item>
+        <item>"الشرب بكثرة يمكن أن يفسد نومك العميق، مما يجعل كل شيء يبدو أصعب في اليوم التالي"</item>
+        <item>"كوب من الماء الآن هو عربون شكر لنفسك في المستقبل. صدقاً، ستشكرك نفسك"</item>
+        <item>"يعالج جسمك حوالي مشروب واحد في الساعة. أي شيء أكثر من ذلك سينتظر دوره فقط ليتم معالجته"</item>
+        <item>"تشرب لتنسى شيئاً ما؟ عقلك يقوم فقط بتأجيل الشعور، وليس حذفه"</item>
+        <item>"تشعر بالإحباط؟ الكحول مادة مسببة للاكتئاب، لذا يمكنها أن تجعل الشعور بالوحدة أثقل غداً"</item>
+        <item>"رسالة سريعة لصديق يمكن أن تمنحك شعوراً أفضل وأطول أمداً من المشروب التالي"</item>
+    </string-array>
+
+    <string-array name="motivational_quotes_highlights">
+        <item>"فقدان الذاكرة"</item>
+        <item>"قوة وليس ضعفاً"</item>
+        <item>"فعالة أكثر بكثير"</item>
+        <item>"الثقة الحقيقية هي ملكك وحدك"</item>
+        <item>"أصعب في اليوم التالي"</item>
+        <item>"ستشكرك نفسك"</item>
+        <item>"ينتظر دوره"</item>
+        <item>"ليس حذفه"</item>
+        <item>"أثقل غداً"</item>
+        <item>"رسالة سريعة لصديق"</item>
+    </string-array>
+
     <string name="device_admin_description">يمنع الأشخاص غير المصرح لهم من إلغاء تثبيت التطبيق.</string>
     <string name="accessibility_service_description">يسمح لقفل التطبيقات باكتشاف فتح التطبيقات المحمية وعرض شاشة التحقق بكلمة المرور.</string>
+
+    <string name="unlock_to_disable_admin">أدخل كلمة المرور لتعطيل إذن المسؤول.</string>
+    <string name="incorrect_pin_try_again">رمز PIN غير صحيح. يرجى المحاولة مرة أخرى.</string>
+    <string name="password_verified_admin">تم التحقق من كلمة المرور، يمكنك الآن تعطيل إذن المسؤول</string>
+    <string name="choose_app_detection">اختر طريقة اكتشاف التطبيقات</string>
+    <string name="app_detection_desc">اختر كيف تريد أن يكتشف AppLock وقت تشغيل التطبيقات المحمية.</string>
+    <string name="notif_perm">إذن الإشعارات</string>
+    <string name="notif_perm_desc">يحتاج Drinking Mode إلى إذن لعرض الإشعارات لإبقائك على اطلاع وللعمل في الخلفية بشكل صحيح. اضغط على \'التالي\' لمنح الإذن.</string>
+    <string name="notif_perm_granted">تم منح إذن الإشعارات تلقائياً في إصدار أندرويد الخاص بك.</string>
+    <string name="welc_applock">مرحباً بك في Drinking Mode</string>
+    <string name="welcome_desc">مساحة آمنة لمساعدتك في الاعتناء بنفسك. لنبدأ الإعداد</string>
+    <string name="secure_apps">تأمين تطبيقاتك</string>
+    <string name="secure_apps_desc">حافظ على حماية تطبيقاتك الخاصة باستخدام آليات قفل متقدمة</string>
+    <string name="display_over_apps">العرض فوق التطبيقات الأخرى</string>
+    <string name="display_over_apps_desc">يحتاج Drinking Mode إلى إذن للعرض فوق التطبيقات الأخرى لإظهار شاشة القفل. اضغط على \'التالي\' وقم بتفعيل الإذن.</string>
+
+    <!-- AppIntroScreen -->
+    <string name="notification_permission_required_desc">إذن الإشعارات مطلوب لكي يعمل AppLock بشكل صحيح.</string>
+    <string name="shizuku_permission_granted">تم منح إذن Shizuku</string>
+    <string name="shizuku_permission_required_desc">إذن Shizuku مطلوب للميزات المتقدمة.</string>
+    <string name="allow_display_over_other_apps">يرجى السماح لـ AppLock بالعرض فوق التطبيقات الأخرى.</string>
+    <string name="disable_battery_optimization_title">تعطيل تحسين البطارية</string>
+    <string name="disable_battery_optimization_desc">لضمان تشغيل AppLock بشكل موثوق في الخلفية، يرجى تعطيل تحسينات البطارية للتطبيق. اضغط على \'التالي\' لفتح الإعدادات.</string>
+    <string name="accessibility_service_title">خدمة إمكانية الوصول</string>
+    <string name="accessibility_service_card_desc">الطريقة القياسية التي تعمل على معظم الأجهزة. تتطلب إذن إمكانية الوصول. قد تواجه تأخيرات طفيفة على بعض الأجهزة.</string>
+    <string name="usage_stats_title">إحصائيات الاستخدام</string>
+    <string name="usage_stats_card_desc">طريقة تجريبية تستخدم إحصائيات استخدام النظام. تعمل بشكل أفضل على بعض الأجهزة.</string>
+    <string name="shizuku_service_title">خدمة Shizuku</string>
+    <string name="shizuku_service_card_desc">طريقة متقدمة بأداء أفضل وتجربة فائقة. تتطلب تثبيت تطبيق Shizuku وتفعيله عبر ADB.</string>
+    <string name="can_change_later_in_settings">يمكنك تغيير هذا لاحقاً من الإعدادات</string>
+    <string name="app_intro_accessibility_desc">
+خدمة إمكانية الوصول مطلوبة لكي يعمل AppLock بشكل صحيح.
+
+إذا ظهرت لك رسالة \"إعداد مقيد\"، فيرجى الانتقال يدوياً إلى الإعدادات > التطبيقات > App Lock > القائمة العلوية اليمنى، والضغط على \"السماح بالإعدادات المقيدة\".
+
+اضغط على \'التالي\' لتفعيلها.
+    </string>
+    <string name="app_intro_usage_stats_title">إذن إحصائيات الاستخدام</string>
+    <string name="app_intro_usage_stats_desc">
+هذا الإذن مطلوب لاكتشاف وقت تشغيل التطبيقات المقفلة.
+
+إذا ظهرت لك رسالة \"إعداد مقيد\"، فيرجى الانتقال يدوياً إلى الإعدادات > التطبيقات > App Lock > القائمة العلوية اليمنى، والضغط على \"السماح بالإعدادات المقيدة\".
+
+اضغط على \'التالي\' لتفعيلها.</string>
+    <string name="app_intro_shizuku_desc">
+يوفر Shizuku ميزات متقدمة مثل قفل تطبيقات النظام والمزيد.
+
+تأكد من تثبيت Shizuku وتفعيله عبر ADB. اضغط على \'التالي\' لمنح الإذن.
+    </string>
+    <string name="app_intro_complete_privacy_title">الإعداد جاهز!</string>
+    <string name="app_intro_complete_privacy_desc">تذكر، هذه أداتك الخاصة، وأنت المتحكم فيها</string>
+    <string name="all_permissions_required">جميع الأذونات مطلوبة للمتابعة.</string>
+    <string name="next_button">التالي</string>
+    <string name="get_started_button">ابدأ الآن</string>
+
+    <!-- New strings for App Selection Page -->
+    <string name="lets_build_safe_zone">لنقم ببناء منطقتك الآمنة</string>
+    <string name="restrict_apps_description">ما هي التطبيقات التي تريد تقييدها عندما يكون وضع \'Drinking Mode\' قيد التشغيل؟ يمكنك دائماً تغيير ذلك لاحقاً.</string>
+    <string name="for_casual">للوضع العادي</string>
+    <string name="drinking_mode">Drinking</string>
+    <string name="add_button">إضافة</string>
+    <string name="most_people_restrict_this_app">معظم الأشخاص يقيدون هذا التطبيق</string>
+
+    <!-- New strings for Menu -->
+    <string name="menu_header">"أكثر من نصف طلاب الجامعات تعرضوا لفقدان الذاكرة أثناء السكر"</string>
+
+    <!-- PasswordOverlayScreen -->
+    <string name="default_app_name">التطبيق</string>
+    <string name="this_app">هذا التطبيق</string>
+    <string name="unlock_app_title">إلغاء قفل %1$s</string>
+    <string name="confirm_biometric_subtitle">أكد الهوية الحيوية للمتابعة</string>
+    <string name="use_pin_button">استخدام PIN</string>
+    <string name="enter_password_to_continue">أدخل كلمة المرور للمتابعة</string>
+    <string name="biometric_authentication_cd">المصادقة الحيوية</string>
+
+    <!-- SetPasswordScreen -->
+    <string name="set_pin_to_continue_toast">يرجى تعيين رمز PIN للمتابعة</string>
+    <string name="authenticate_to_reset_pin_title">المصادقة لإعادة تعيين رمز PIN</string>
+    <string name="use_device_pin_pattern_password_subtitle">استخدم رمز PIN الخاص بالجهاز أو النمط أو كلمة المرور</string>
+    <string name="enter_current_pin_title">أدخل رمز PIN الحالي</string>
+    <string name="confirm_pin_title">تأكيد رمز PIN</string>
+    <string name="set_new_pin_title">تعيين رمز PIN جديد</string>
+    <string name="create_pin_explanation">يرجى إنشاء رمز PIN لحماية تطبيقاتك المقفلة. سيكون هذا الرمز مطلوباً كلما حاولت الوصول إلى تطبيق مقفل.</string>
+    <string name="enter_current_pin_label">أدخل رمز PIN الحالي</string>
+    <string name="confirm_new_pin_label">تأكيد رمز PIN الجديد</string>
+    <string name="create_new_pin_label">إنشاء رمز PIN جديد</string>
+    <string name="tooltip_enter_current_pin">أدخل رمز PIN الحالي للمتابعة</string>
+    <string name="tooltip_confirm_pin">يرجى إدخال نفس رمز PIN مرة أخرى للتأكيد</string>
+    <string name="tooltip_create_pin_min_length">أنشئ رمز PIN مكوناً من 4 أرقام على الأقل</string>
+    <string name="information_cd">معلومات</string>
+    <string name="pins_dont_match_error">رموز PIN غير متطابقة. حاول مرة أخرى.</string>
+    <string name="pin_min_length_error">يجب أن يتكون رمز PIN من 4 أرقام على الأقل</string>
+    <string name="re_enter_new_pin_confirm_label">أعد إدخال رمز PIN الجديد للتأكيد</string>
+    <string name="reset_using_device_password_button">إعادة التعيين باستخدام كلمة مرور الجهاز</string>
+    <string name="cancel_button">إلغاء</string>
+    <string name="start_over_button">البدء من جديد</string>
+    <string name="password_set_successfully_toast">تم تعيين كلمة المرور بنجاح</string>
+
+    <!-- MainScreen -->
+    <string name="main_screen_anti_uninstall_log">تم تفعيل الحماية ضد إلغاء التثبيت</string>
+    <string name="main_screen_shizuku_not_available_toast">Shizuku غير متاح. يرجى تثبيت Shizuku وتكوينه.</string>
+    <string name="main_screen_overlay_permission_dialog_title">إذن العرض فوق التطبيقات مطلوب</string>
+    <string name="main_screen_overlay_permission_dialog_text">يرجى منح التطبيق إذن العرض فوق التطبيقات الأخرى في الإعدادات. هذا مطلوب للسماح للتطبيق بإظهار شاشة القفل.</string>
+    <string name="main_screen_overlay_permission_open_settings_button">فتح الإعدادات</string>
+    <string name="main_screen_shizuku_manual_permission_toast">يرجى منح إذن Shizuku يدوياً</string>
+    <string name="main_screen_device_admin_explanation">يتطلب App Lock إذن مسؤول الجهاز لمنع إلغاء التثبيت. لن يؤثر ذلك على وظائف جهازك.</string>
+    <string name="main_screen_app_protection_cd">حماية التطبيقات</string>
+    <string name="main_screen_settings_cd">الإعدادات</string>
+    <string name="main_screen_loading_applications_text">جاري تحميل التطبيقات…</string>
+    <string name="main_screen_search_apps_placeholder">بحث عن تطبيقات</string>
+    <string name="main_screen_search_cd">بحث</string>
+    <string name="main_screen_empty_search_title">لم يتم العثور على تطبيقات</string>
+    <string name="main_screen_empty_search_subtitle">حاول تعديل بحثك</string>
+
+    <!-- SettingsScreen -->
+    <string name="settings_screen_title">الإعدادات</string>
+    <string name="settings_screen_back_cd">رجوع</string>
+    <string name="settings_screen_permission_required_dialog_title">الإذن مطلوب</string>
+    <string name="settings_screen_permission_required_dialog_text">لتفعيل الحماية ضد إلغاء التثبيت، يتطلب App Lock إذنين: مسؤول الجهاز وخدمة إمكانية الوصول. هذه الأذونات ضرورية لمنع إلغاء التثبيت غير المصرح به وضمان حماية قوية. هل ترغب في المتابعة لمنح هذه الأذونات؟</string>
+    <string name="settings_screen_permission_required_proceed_button">متابعة</string>
+    <string name="settings_screen_device_admin_dialog_title">إذن مسؤول الجهاز</string>
+    <string name="settings_screen_device_admin_dialog_text">يحتاج Drinking Mode إلى إذن مسؤول الجهاز لمنع إلغاء التثبيت غير المصرح به. يرجى منح هذا الإذن في الشاشة التالية. لن يؤثر هذا على الوظائف العادية لجهازك.</string>
+    <string name="settings_screen_device_admin_grant_button">منح الإذن</string>
+    <string name="settings_screen_accessibility_dialog_title">إذن خدمة إمكانية الوصول</string>
+    <string name="settings_screen_accessibility_dialog_text">يحتاج Drinking Mode أيضاً إلى إذن خدمة إمكانية الوصول لمراقبة محاولات إلغاء تثبيت التطبيق وإعادة تفعيل مسؤول الجهاز إذا تم تعطيله. هذا يضمن بقاء ميزة الحماية ضد إلغاء التثبيت فعالة. يرجى تمكين خدمة إمكانية الوصول لـ App Lock في الإعدادات.</string>
+    <string name="settings_screen_accessibility_open_settings_button">فتح الإعدادات</string>
+    <string name="settings_screen_lock_screen_customization_title">تخصيص شاشة القفل</string>
+    <string name="settings_screen_max_brightness_title">أقصى سطوع</string>
+    <string name="settings_screen_max_brightness_desc">عرض شاشة القفل بأقصى سطوع للوضوح</string>
+    <string name="settings_screen_biometric_auth_title">المصادقة الحيوية</string>
+    <string name="settings_screen_biometric_auth_desc">استخدم بصمة الإصبع أو التعرف على الوجه إذا كان متاحاً</string>
+    <string name="settings_screen_biometric_auth_unavailable">المصادقة الحيوية غير متاحة على هذا الجهاز.</string>
+    <string name="settings_screen_auto_prompt_biometric_title">المطالبة التلقائية بالحيوية</string>
+    <string name="settings_screen_auto_prompt_biometric_desc">إظهار مطالبة المصادقة الحيوية تلقائياً على شاشة القفل</string>
+    <string name="settings_screen_app_locking_behavior_title">سلوك قفل التطبيقات</string>
+    <string name="settings_screen_unlock_behavior_title">سلوك إلغاء القفل</string>
+    <string name="settings_screen_unlock_behavior_desc">قم بتعطيل هذا إذا كان إلغاء القفل يؤدي إلى إعادة تشغيل التطبيق</string>
+    <string name="settings_screen_unlock_behavior_option_close">إغلاق شاشة القفل</string>
+    <string name="settings_screen_unlock_behavior_option_launch">إغلاق شاشة القفل وتشغيل التطبيق</string>
+    <string name="settings_screen_auto_unlock_title">إلغاء القفل التلقائي</string>
+    <string name="settings_screen_auto_unlock_desc">إلغاء قفل التطبيق بمجرد إدخال رمز PIN الصحيح</string>
+    <string name="settings_screen_unlock_duration_title">مدة إلغاء القفل</string>
+    <string name="settings_screen_unlock_duration_desc">إبقاء التطبيقات مفتوحة لمدة محددة بعد أول عملية إلغاء قفل</string>
+    <string name="settings_screen_unlock_duration_dialog_title">ضبط مدة إلغاء القفل</string>
+    <string name="settings_screen_unlock_duration_dialog_desc">ستبقى التطبيقات مفتوحة لهذه المدة بعد أول عملية إلغاء قفل. اختر 0 ثانية للتعطيل.</string>
+    <string name="settings_screen_unlock_duration_dialog_seconds_suffix">ثانية</string>
+    <string name="settings_screen_security_title">الأمان</string>
+    <string name="settings_screen_change_pin_title">تغيير رمز PIN</string>
+    <string name="settings_screen_change_pin_desc">تحديث رمز PIN الحالي</string>
+    <string name="settings_screen_anti_uninstall_title">حماية ضد إلغاء التثبيت</string>
+    <string name="settings_screen_anti_uninstall_desc">منع إلغاء التثبيت غير المصرح به لـ App Lock</string>
+    <string name="settings_screen_haptic_feedback_title">الاستجابة اللمسية</string>
+    <string name="settings_screen_haptic_feedback_desc">تعطيل الاستجابة اللمسية عند ضغط المفاتيح</string>
+    <string name="settings_screen_backend_implementation_title">تنفيذ الخلفية</string>
+    <string name="settings_screen_backend_implementation_desc">اختر الطريقة التي يستخدمها AppLock لاكتشاف التطبيقات في المقدمة</string>
+    <string name="settings_screen_backend_implementation_accessibility_title">خدمة إمكانية الوصول</string>
+    <string name="settings_screen_backend_implementation_accessibility_desc">الطريقة القياسية، قد تواجه تأخيرات طفيفة على بعض الأجهزة.</string>
+    <string name="settings_screen_backend_implementation_usage_stats_title">إحصائيات الاستخدام</string>
+    <string name="settings_screen_backend_implementation_usage_stats_desc">طريقة تجريبية، تعمل بشكل أفضل على بعض الأجهزة.</string>
+    <string name="settings_screen_backend_implementation_shizuku_title">Shizuku</string>
+    <string name="settings_screen_backend_implementation_shizuku_desc">طريقة متقدمة، تتطلب إعداد Shizuku عبر ADB.</string>
+    <string name="settings_screen_backend_implementation_shizuku_unavailable">Shizuku غير متاح أو تم رفض الإذن.</string>
+    <string name="settings_screen_backend_implementation_shizuku_experimental_title">ميزات Shizuku التجريبية</string>
+    <string name="settings_screen_backend_implementation_shizuku_experimental_desc">تمكين الميزات التجريبية لخلفية Shizuku (مثل قفل أنشطة محددة). قد يسبب عدم استقرار.</string>
+    <string name="settings_screen_about_title">حول</string>
+    <string name="settings_screen_developer_title">المطور</string>
+    <string name="settings_screen_developer_name">Pranav Purwar</string>
+    <string name="settings_screen_source_code_title">كود المصدر</string>
+    <string name="settings_screen_source_code_desc">عرض كود المصدر على GitHub</string>
+    <string name="text_difficulty_header">إعدادات الوضع الجدي</string>
+    <string name="text_difficulty_body">اختر اللعبة والصعوبة التي ستحتاج لتجاوزها لفك قفل التطبيقات. اجعلها صعبة بما يكفي لمنع نفسك أثناء السكر، ولكن ممكنة عندما تكون واعياً.</string>
+
+    <!-- AppLockUtils.kt -->
+    <string name="utils_battery_ignore_toast">يرجى السماح لتطبيقنا بتجاهل تحسينات البطارية.</string>
+    <string name="utils_battery_specific_settings_not_found_toast">تعذر العثور على إعدادات محددة. يرجى إزالة التطبيق من قيود البطارية.</string>
+    <string name="utils_battery_settings_not_found_toast">تعذر فتح أي من إعدادات البطارية.</string>
+    <string name="utils_usage_permission_error_log">خطأ في التحقق من إذن الاستخدام: </string>
+
+    <!-- ShizukuPermissionDialog.kt -->
+    <string name="shizuku_permission_dialog_title">منح إذن Shizuku</string>
+    <string name="shizuku_permission_dialog_text_1">لقد قمت بتفعيل وضع Shizuku، ولكن التطبيق يتطلب أذونات إضافية ليعمل بشكل صحيح.</string>
+    <string name="dialog_text_press_grant_permission_to_open_settings">اضغط على \'منح الإذن\' لفتح الإعدادات ومنح الأذونات اللازمة.</string>
+    <string name="grant_permission_button">منح الإذن</string>
+    <string name="open_settings_button">فتح الإعدادات</string>
+
+    <!-- DeviceAdminPermissionDialog.kt -->
+    <string name="device_admin_permission_dialog_title">إذن مسؤول الجهاز مطلوب</string>
+    <string name="device_admin_permission_dialog_text">لقد قمت بتفعيل وضع الحماية ضد إلغاء التثبيت، وهو يتطلب إذن مسؤول الجهاز لحماية التطبيق.</string>
+
+    <!-- AntiUninstallAccessibilityPermissionDialog.kt -->
+    <string name="anti_uninstall_accessibility_permission_dialog_title">إذن إمكانية الوصول مطلوب</string>
+    <string name="anti_uninstall_accessibility_permission_dialog_text">لقد قمت بتفعيل وضع الحماية ضد إلغاء التثبيت، ولكن التطبيق يتطلب أذونات إمكانية الوصول لفرضها.</string>
+
+    <!-- AdminPasswordVerificationDialog.kt -->
+    <string name="admin_password_verification_dialog_title">التحقق من كلمة المرور مطلوب</string>
+    <string name="admin_password_verification_dialog_text">يرجى إدخال كلمة مرور قفل التطبيق لتعطيل أذونات المسؤول</string>
+    <string name="password_label">كلمة المرور</string>
+    <string name="password_empty_error">كلمة المرور لا يمكن أن تكون فارغة</string>
+    <string name="incorrect_password_error">كلمة مرور غير صحيحة</string>
+    <string name="verify_button">تحقق</string>
+
+    <!-- AccessibilityServiceGuideDialog.kt -->
+    <string name="accessibility_guide_dialog_title">تفعيل خدمة إمكانية الوصول</string>
+    <string name="accessibility_guide_dialog_text_1">يحتاج App Lock إلى إذن إمكانية الوصول لاكتشاف وقت تشغيل التطبيقات المحمية.</string>
+    <string name="accessibility_guide_dialog_text_2">يرجى اتباع هذه الخطوات:</string>
+    <string name="accessibility_guide_dialog_text_3">
+1. اضغط على \'فتح الإعدادات\' أدناه
+
+2. قم بتحويل المفتاح إلى وضع التشغيل (ON)
+
+3. اضغط على \'سماح\' في حوار التأكيد.
+    </string>
+    <string name="accessibility_guide_open_settings_button">فتح الإعدادات</string>
+    <string name="settings_screen_about_and_support_title">حول والدعم</string>
+    <string name="settings_screen_unlock_duration_summary_minutes">%1$d دقيقة</string>
+    <string name="settings_screen_unlock_duration_summary_immediate">قفل فوراً</string>
+    <string name="settings_screen_biometric_auth_desc_available">استخدم بصمة الإصبع أو التعرف على الوجه لفك قفل التطبيقات
+    </string>
+    <string name="settings_screen_biometric_auth_desc_unavailable">المصادقة الحيوية لم يتم إعدادها/غير متاحة.
+    </string>
+    <string name="settings_screen_shizuku_permission_granted">تم منح إذن Shizuku</string>
+    <string name="settings_screen_shizuku_permission_required_desc">إذن Shizuku مطلوب للميزات المتقدمة.
+    </string>
+    <string name="settings_screen_shizuku_not_running_toast">Shizuku لا يعمل</string>
+    <string name="settings_screen_usage_permission_toast">يرجى منح إذن الوصول إلى الاستخدام.
+    </string>
+    <string name="settings_screen_unlock_duration_dialog_description_new">اختر المدة التي يجب أن تظل فيها التطبيقات مفتوحة بعد إدخال رمز PIN:
+    </string>
+    <string name="settings_screen_unlock_duration_dialog_option_immediate">قفل فوراً</string>
+    <string name="settings_screen_unlock_duration_dialog_option_minute">%1$d دقيقة</string>
+    <string name="settings_screen_unlock_duration_dialog_option_hour">ساعة واحدة</string>
+    <string name="settings_screen_permission_required_dialog_text_1">لتفعيل الحماية ضد إلغاء التثبيت، يحتاج App Lock إلى إذنين:
+    </string>
+    <string name="settings_screen_permission_required_dialog_text_2">1. مسؤول الجهاز - يمنع إلغاء التثبيت\n2. خدمة إمكانية الوصول - تراقب استخدام التطبيقات\n\nتساعد هذه الأذونات في حماية التطبيق من الإزالة دون علمك.
+    </string>
+    <string name="settings_screen_device_admin_dialog_text_1">يحتاج App Lock إلى إذن مسؤول الجهاز لمنع إلغاء التثبيت.
+    </string>
+    <string name="settings_screen_device_admin_dialog_text_2">يسمح هذا الإذن للتطبيق بـ:\n• منع نفسه من إلغاء التثبيت\n• حماية إعدادات قفل التطبيق لديك\n\nلن يؤثر ذلك على الوظائف العادية لجهازك.
+    </string>
+    <string name="settings_screen_accessibility_dialog_text_1">يحتاج App Lock إلى إذن خدمة إمكانية الوصول لمراقبة استخدام التطبيقات.
+    </string>
+    <string name="settings_screen_accessibility_dialog_text_2">يسمح هذا الإذن للتطبيق بـ:\n• اكتشاف وقت فتح التطبيقات\n• إظهار شاشة القفل عند الحاجة\n• توفير حماية سلسة للتطبيقات
+    </string>
+    <string name="settings_screen_accessibility_dialog_text_3">خصوصيتك محمية - لا يتم جمع أي بيانات أو مشاركتها.
+    </string>
+    <string name="settings_screen_backend_implementation_shizuku_advanced">متقدم</string>
+    <string name="settings_screen_fallback_selection_dialog_title">اختر طريقة احتياطية</string>
+    <string name="settings_screen_fallback_selection_dialog_desc">اختر طريقة احتياطية لاستخدامها عندما تفشل الطريقة الأساسية:
+    </string>
+    <string name="confirm_button">تأكيد</string>
+    <string name="enable_button">تمكين</string>
+    <string name="back_button_cd">رجوع</string>
+
+    <string name="accessibility_permission_dialog_message">يستخدم Drinking Mode خدمة إمكانية الوصول لاكتشاف وقت فتح تطبيق مقفل، حتى يتمكن من تأمينه. هذه الخدمة ضرورية لكي يعمل التطبيق بشكل صحيح.</string>
+    <string name="accept">قبول</string>
+    <string name="decline">رفض</string>
+    <string name="accessibility_permission_declined_message">إذن إمكانية الوصول مطلوب لاستخدام هذه الميزة. يرجى تفعيله في الإعدادات للمتابعة.</string>
 </resources>

@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="app_name">ڈرنکنگ موڈ</string>
+    <string name="get_consult">مشورہ لیں</string>
+    <string name="casual_mode_title">یہ کیژول موڈ ہے</string>
+    <string name="casual_mode_subtitle">(ہلکی پھلکی پینے کے لیے)</string>
+    <string name="casual_mode_description">پارٹی؟ اپنے پیاروں کے ساتھ جشن منائیں..</string>
+    <string name="change_button">تبدیل کریں</string>
+    <string name="activate_button">فعال کریں</string>
+
+    <string name="activated_casual_mode_title">کیژول موڈ فعال کر دیا گیا۔</string>
+    <string name="activated_casual_mode_description">اپنے دوستوں کے ساتھ\nپینے کا لطف اٹھائیں۔</string>
+    <string name="locked_button">لاک شدہ</string>
+
+    <string name="serious_mode_title">یہ سیریس موڈ ہے۔</string>
+    <string name="serious_mode_description">کیا آپ اکیلے\nزیادہ پینے جا رہے ہیں؟</string>
+    <string name="activated_serious_mode_title">سیریس موڈ فعال کر دیا گیا۔</string>
+    <string name="activated_serious_mode_description">اچھی طرح پیئیں، محفوظ رہیں۔</string>
+
+    <string name="settings_title">ترتیبات</string>
+    <string name="settings_section_safety">حفاظت</string>
+    <string name="settings_item_change_pin">پن کوڈ تبدیل کریں</string>
+    <string name="settings_item_test_difficulty">ٹیسٹ کی مشکل</string>
+    <string name="settings_section_account">اکاؤنٹ</string>
+    <string name="settings_item_privacy_policy">پرائیویسی اور پالیسیاں</string>
+    <string name="settings_item_terms_conditions">شرائط و ضوابط</string>
+    <string name="settings_item_customer_support">کسٹمر سپورٹ</string>
+    <string name="settings_section_in_app">ایپ میں</string>
+    <string name="settings_item_languages">زبانیں</string>
+
+    <string name="menu_home">ہوم</string>
+    <string name="menu_app_list">ایپس کی فہرست</string>
+    <string name="menu_community">کمیونٹی</string>
+    <string name="menu_coming_soon">جلد آ رہا ہے</string>
+    <string name="menu_settings">ترتیبات</string>
+    <string name="menu_header_part1">"نشے سے ملنے والا اعتماد صرف عارضی ہے۔ "</string>
+    <string name="menu_header_part2">اصل اعتماد آپ کا اپنا ہے</string>
+    <string name="menu_subtitle">ڈرنکنگ نالج</string>
+
+    <string-array name="motivational_quotes">
+        <item>"یونیورسٹی کے آدھے سے زیادہ طلباء نشے کی حالت میں یادداشت کھو جانے (Blackouts) کا تجربہ کرتے ہیں"</item>
+        <item>"اگر آپ ٹھیک محسوس نہیں کر رہے تو یہ کوئی بری بات نہیں ہے۔ کسی سے رابطہ کرنا طاقت کی علامت ہے، کمزوری کی نہیں"</item>
+        <item>"کبھی کبھی ہم دوسروں سے جڑا ہوا محسوس کرنے کے لیے پیتے ہیں۔ ایک حقیقی گفتگو، چاہے وہ مختصر ہی کیوں نہ ہو، زیادہ بہتر کام کرتی ہے"</item>
+        <item>"نشے سے ملنے والا اعتماد صرف عارضی ہے۔ اصل اعتماد آپ کا اپنا ہے"</item>
+        <item>"زیادہ پینا آپ کی گہری نیند میں خلل ڈال سکتا ہے، جس سے اگلے دن سب کچھ مشکل محسوس ہوتا ہے"</item>
+        <item>"ابھی ایک گلاس پانی پینا آپ کے مستقبل کے لیے ایک تحفہ ہے۔ یقین مانیں، آپ خود کا شکریہ ادا کریں گے"</item>
+        <item>"آپ کا جسم ایک گھنٹے میں تقریباً ایک ڈرنک کو ہضم کرتا ہے۔ اس سے زیادہ کچھ بھی صرف ہضم ہونے کے لیے اپنی باری کا انتظار کر رہا ہے"</item>
+        <item>"کچھ بھولنے کے لیے پی رہے ہیں؟ آپ کا دماغ صرف احساس کو عارضی طور پر روک رہا ہے، اسے ختم نہیں کر رہا"</item>
+        <item>"اداس محسوس کر رہے ہیں؟ الکحل ایک ڈپریشن پیدا کرنے والی چیز ہے، اس لیے یہ اگلے دن تنہائی کو مزید سنگین بنا سکتی ہے"</item>
+        <item>"کسی دوست کو ایک مختصر میسج کرنا آپ کو اگلی ڈرنک کے مقابلے میں بہتر اور دیرپا خوشی دے سکتا ہے"</item>
+    </string-array>
+
+    <string-array name="motivational_quotes_highlights">
+        <item>"یادداشت کا کھو جانا"</item>
+        <item>"طاقت، نہ کہ کمزوری"</item>
+        <item>"زیادہ بہتر کام کرتی ہے"</item>
+        <item>"اصل اعتماد آپ کا اپنا ہے"</item>
+        <item>"اگلے دن مشکل محسوس ہوتا ہے"</item>
+        <item>"وہ آپ کا شکریہ ادا کریں گے"</item>
+        <item>"باری کا انتظار"</item>
+        <item>"ختم نہیں کر رہا"</item>
+        <item>"کل زیادہ سنگین"</item>
+        <item>"دوست کو ایک مختصر میسج"</item>
+    </string-array>
+
+    <string name="device_admin_description">غیر مجاز افراد کو ایپ ان انسٹال کرنے سے روکتا ہے۔</string>
+    <string name="accessibility_service_description">ایپ لاک کو یہ معلوم کرنے کی اجازت دیتا ہے کہ محفوظ ایپس کب کھولی جاتی ہیں اور پاس ورڈ کی تصدیق دکھاتا ہے۔</string>
+
+    <string name="unlock_to_disable_admin">ایڈمن کی اجازت ختم کرنے کے لیے اپنا پاس ورڈ درج کریں۔</string>
+    <string name="incorrect_pin_try_again">غلط پن۔ براہ کرم دوبارہ کوشش کریں۔</string>
+    <string name="password_verified_admin">پاس ورڈ کی تصدیق ہو گئی، اب آپ ایڈمن کی اجازت ختم کر سکتے ہیں</string>
+    <string name="choose_app_detection">ایپ کا پتہ لگانے کا طریقہ منتخب کریں</string>
+    <string name="app_detection_desc">ایپ لاک سے محفوظ ایپس کے لانچ ہونے کا پتہ کیسے لگانا چاہتے ہیں۔</string>
+    <string name="notif_perm">نوٹیفکیشن کی اجازت</string>
+    <string name="notif_perm_desc">ڈرنکنگ موڈ کو آپ کو باخبر رکھنے اور بیک گراؤنڈ میں صحیح طریقے سے کام جاری رکھنے کے لیے نوٹیفکیشن دکھانے کی اجازت درکار ہے۔ اجازت دینے کے لیے \'اگلا\' پر ٹیپ کریں۔</string>
+    <string name="notif_perm_granted">آپ کے اینڈرائیڈ ورژن پر نوٹیفکیشن کی اجازت خود بخود مل جاتی ہے۔</string>
+    <string name="welc_applock">ڈرنکنگ موڈ میں خوش آمدید</string>
+    <string name="welcome_desc">آپ کی اپنی دیکھ بھال میں مدد کرنے کے لیے ایک محفوظ جگہ۔ آئیے سیٹ اپ شروع کرتے ہیں</string>
+    <string name="secure_apps">اپنی ایپس کو محفوظ بنائیں</string>
+    <string name="secure_apps_desc">ایڈوانس لاکنگ میکانزم کے ساتھ اپنی نجی ایپس کو محفوظ رکھیں</string>
+    <string name="display_over_apps">دیگر ایپس کے اوپر ڈسپلے کریں</string>
+    <string name="display_over_apps_desc">ڈرنکنگ موڈ کو لاک اسکرین دکھانے کے لیے دیگر ایپس کے اوپر ڈسپلے کرنے کی اجازت درکار ہے۔ \'اگلا\' پر ٹیپ کریں اور اجازت فعال کریں۔</string>
+
+    <!-- AppIntroScreen -->
+    <string name="notification_permission_required_desc">ایپ لاک کے صحیح طریقے سے کام کرنے کے لیے نوٹیفکیشن کی اجازت درکار ہے۔</string>
+    <string name="shizuku_permission_granted">شیزوکو (Shizuku) کی اجازت مل گئی</string>
+    <string name="shizuku_permission_required_desc">جدید خصوصیات کے لیے شیزوکو کی اجازت درکار ہے۔</string>
+    <string name="allow_display_over_other_apps">براہ کرم ایپ لاک کو دیگر ایپس کے اوپر ڈسپلے کرنے کی اجازت دیں۔</string>
+    <string name="disable_battery_optimization_title">بیٹری آپٹیمائزیشن کو غیر فعال کریں</string>
+    <string name="disable_battery_optimization_desc">اس بات کو یقینی بنانے کے لیے کہ ایپ لاک بیک گراؤنڈ میں قابل اعتماد طریقے سے چلے، براہ کرم ایپ کے لیے بیٹری آپٹیمائزیشن کو غیر فعال کریں۔ ترتیبات کھولنے کے لیے \'اگلا\' پر ٹیپ کریں۔</string>
+    <string name="accessibility_service_title">ایکسیسبیلٹی سروس (Accessibility Service)</string>
+    <string name="accessibility_service_card_desc">معیاری طریقہ جو زیادہ تر آلات پر کام کرتا ہے۔ ایکسیسبیلٹی کی اجازت درکار ہے۔ کچھ آلات پر معمولی تاخیر ہو سکتی ہے۔</string>
+    <string name="usage_stats_title">استعمال کے اعدادوشمار (Usage Stats)</string>
+    <string name="usage_stats_card_desc">سسٹم کے استعمال کے اعدادوشمار استعمال کرنے والا تجرباتی طریقہ۔ کچھ آلات پر بہتر کام کرتا ہے۔</string>
+    <string name="shizuku_service_title">شیزوکو سروس (Shizuku Service)</string>
+    <string name="shizuku_service_card_desc">بہتر کارکردگی اور بہترین تجربے کے ساتھ جدید طریقہ۔ ADB کے ذریعے شیزوکو ایپ کی تنصیب اور اسے فعال کرنا ضروری ہے۔</string>
+    <string name="can_change_later_in_settings">آپ اسے بعد میں ترتیبات میں تبدیل کر سکتے ہیں</string>
+    <string name="app_intro_accessibility_desc">
+ایپ لاک کے صحیح طریقے سے کام کرنے کے لیے ایکسیسبیلٹی سروس درکار ہے۔
+
+اگر آپ کو \"Restricted Setting\" کا پیغام ملے تو براہ کرم دستی طور پر ترتیبات > ایپس > ایپ لاک > اوپر دائیں مینو پر جائیں، اور \"Allow restricted settings\" دبائیں۔
+
+اسے فعال کرنے کے لیے \'اگلا\' پر ٹیپ کریں۔
+    </string>
+    <string name="app_intro_usage_stats_title">استعمال کے اعدادوشمار کی اجازت</string>
+    <string name="app_intro_usage_stats_desc">
+یہ اجازت لاک شدہ ایپس کے لانچ ہونے کا پتہ لگانے کے لیے درکار ہے۔
+
+اگر آپ کو \"Restricted Setting\" کا پیغام ملے تو براہ کرم دستی طور پر ترتیبات > ایپس > ایپ لاک > اوپر دائیں مینو پر جائیں، اور \"Allow restricted settings\" دبائیں۔
+
+اسے فعال کرنے کے لیے \'اگلا\' پر ٹیپ کریں۔</string>
+    <string name="app_intro_shizuku_desc">
+شیزوکو سسٹم ایپس کو لاک کرنے جیسی جدید خصوصیات فراہم کرتا ہے۔
+
+یقینی بنائیں کہ آپ کے پاس شیزوکو انسٹال ہے اور ADB کے ذریعے فعال ہے۔ اجازت دینے کے لیے \'اگلا\' پر ٹیپ کریں۔
+    </string>
+    <string name="app_intro_complete_privacy_title">سیٹ اپ تیار ہے!</string>
+    <string name="app_intro_complete_privacy_desc">یاد رکھیں، یہ آپ کا آلہ ہے، اور آپ کنٹرول میں ہیں</string>
+    <string name="all_permissions_required">آگے بڑھنے کے لیے تمام اجازتیں درکار ہیں۔</string>
+    <string name="next_button">اگلا</string>
+    <string name="get_started_button">شروع کریں</string>
+
+    <!-- New strings for App Selection Page -->
+    <string name="lets_build_safe_zone">آئیے آپ کا محفوظ زون بنائیں</string>
+    <string name="restrict_apps_description">جب \'ڈرنکنگ موڈ\' آن ہو تو آپ کن ایپس کو محدود کرنا چاہتے ہیں؟ آپ اسے بعد میں کسی بھی وقت تبدیل کر سکتے ہیں۔</string>
+    <string name="for_casual">کیژول کے لیے</string>
+    <string name="drinking_mode">ڈرنکنگ</string>
+    <string name="add_button">شامل کریں</string>
+    <string name="most_people_restrict_this_app">زیادہ تر لوگ اس ایپ کو محدود کرتے ہیں</string>
+
+    <!-- New strings for Menu -->
+    <string name="menu_header">“یونیورسٹی کے آدھے سے زیادہ طلباء نشے کی حالت میں یادداشت کھو جانے کا تجربہ کرتے ہیں”</string>
+
+    <!-- PasswordOverlayScreen -->
+    <string name="default_app_name">ایپ</string>
+    <string name="this_app">اس ایپ</string>
+    <string name="unlock_app_title">%1$s کو ان لاک کریں</string>
+    <string name="confirm_biometric_subtitle">آگے بڑھنے کے لیے بائیومیٹرک کی تصدیق کریں</string>
+    <string name="use_pin_button">پن (PIN) استعمال کریں</string>
+    <string name="enter_password_to_continue">آگے بڑھنے کے لیے پاس ورڈ درج کریں</string>
+    <string name="biometric_authentication_cd">بائیومیٹرک تصدیق</string>
+
+    <!-- SetPasswordScreen -->
+    <string name="set_pin_to_continue_toast">براہ کرم جاری رکھنے کے لیے ایک پن سیٹ کریں</string>
+    <string name="authenticate_to_reset_pin_title">پن ری سیٹ کرنے کے لیے تصدیق کریں</string>
+    <string name="use_device_pin_pattern_password_subtitle">اپنے ڈیوائس کا پن، پیٹرن یا پاس ورڈ استعمال کریں</string>
+    <string name="enter_current_pin_title">موجودہ پن درج کریں</string>
+    <string name="confirm_pin_title">پن کی تصدیق کریں</string>
+    <string name="set_new_pin_title">نیا پن سیٹ کریں</string>
+    <string name="create_pin_explanation">براہ کرم اپنی لاک شدہ ایپس کی حفاظت کے لیے ایک پن بنائیں۔ جب بھی آپ لاک شدہ ایپ تک رسائی حاصل کرنے کی کوشش کریں گے تو اس پن کی ضرورت ہوگی۔</string>
+    <string name="enter_current_pin_label">اپنا موجودہ پن درج کریں</string>
+    <string name="confirm_new_pin_label">اپنے نئے پن کی تصدیق کریں</string>
+    <string name="create_new_pin_label">نیا پن بنائیں</string>
+    <string name="tooltip_enter_current_pin">جاری رکھنے کے لیے اپنا موجودہ پن درج کریں</string>
+    <string name="tooltip_confirm_pin">براہ کرم تصدیق کے لیے وہی پن دوبارہ درج کریں</string>
+    <string name="tooltip_create_pin_min_length">کم از کم 4 ہندسوں کا پن بنائیں</string>
+    <string name="information_cd">معلومات</string>
+    <string name="pins_dont_match_error">پن مطابقت نہیں رکھتے۔ دوبارہ کوشش کریں۔</string>
+    <string name="pin_min_length_error">پن کم از کم 4 ہندسوں کا ہونا چاہیے</string>
+    <string name="re_enter_new_pin_confirm_label">تصدیق کے لیے اپنا نیا پن دوبارہ درج کریں</string>
+    <string name="reset_using_device_password_button">ڈیوائس پاس ورڈ کا استعمال کرتے ہوئے ری سیٹ کریں</string>
+    <string name="cancel_button">منسوخ کریں</string>
+    <string name="start_over_button">دوبارہ شروع کریں</string>
+    <string name="password_set_successfully_toast">پاس ورڈ کامیابی سے سیٹ ہو گیا</string>
+
+    <!-- MainScreen -->
+    <string name="main_screen_anti_uninstall_log">اینٹی ان انسٹال فعال ہے</string>
+    <string name="main_screen_shizuku_not_available_toast">شیزوکو دستیاب نہیں ہے۔ براہ کرم شیزوکو انسٹال اور ترتیب دیں۔</string>
+    <string name="main_screen_overlay_permission_dialog_title">اوورلے کی اجازت درکار ہے</string>
+    <string name="main_screen_overlay_permission_dialog_text">براہ کرم ترتیبات میں ایپ کو اوورلے ڈرا کرنے کی اجازت دیں۔ ایپ کو لاک اسکرین دکھانے کے لیے یہ ضروری ہے۔</string>
+    <string name="main_screen_overlay_permission_open_settings_button">ترتیبات کھولیں</string>
+    <string name="main_screen_shizuku_manual_permission_toast">براہ کرم دستی طور پر شیزوکو کی اجازت دیں</string>
+    <string name="main_screen_device_admin_explanation">ایپ لاک کو ان انسٹال ہونے سے روکنے کے لیے ڈیوائس ایڈمن کی اجازت درکار ہے۔ یہ آپ کے آلے کی کارکردگی پر اثر انداز نہیں ہوگا۔</string>
+    <string name="main_screen_app_protection_cd">ایپ کا تحفظ</string>
+    <string name="main_screen_settings_cd">ترتیبات</string>
+    <string name="main_screen_loading_applications_text">ایپلی کیشنز لوڈ ہو رہی ہیں…</string>
+    <string name="main_screen_search_apps_placeholder">ایپس تلاش کریں</string>
+    <string name="main_screen_search_cd">تلاش کریں</string>
+    <string name="main_screen_empty_search_title">کوئی ایپ نہیں ملی</string>
+    <string name="main_screen_empty_search_subtitle">آپ کی تلاش کو تبدیل کر کے دیکھیں</string>
+
+    <!-- SettingsScreen -->
+    <string name="settings_screen_title">ترتیبات</string>
+    <string name="settings_screen_back_cd">واپس</string>
+    <string name="settings_screen_permission_required_dialog_title">اجازت درکار ہے</string>
+    <string name="settings_screen_permission_required_dialog_text">اینٹی ان انسٹال کو فعال کرنے کے لیے، ایپ لاک کو دو اجازتیں درکار ہیں: ڈیوائس ایڈمنسٹریٹر اور ایکسیسبیلٹی سروس۔ یہ غیر مجاز ان انسٹالیشن کو روکنے اور مضبوط تحفظ کو یقینی بنانے کے لیے ضروری ہیں۔ کیا آپ یہ اجازتیں دینا چاہیں گے؟</string>
+    <string name="settings_screen_permission_required_proceed_button">آگے بڑھیں</string>
+    <string name="settings_screen_device_admin_dialog_title">ڈیوائس ایڈمنسٹریٹر کی اجازت</string>
+    <string name="settings_screen_device_admin_dialog_text">ڈرنکنگ موڈ کو غیر مجاز ان انسٹالیشن کو روکنے کے لیے ڈیوائس ایڈمنسٹریٹر کی اجازت درکار ہے۔ براہ کرم اگلی اسکرین میں یہ اجازت دیں۔ اس سے آپ کے آلے کی عام کارکردگی متاثر نہیں ہوگی۔</string>
+    <string name="settings_screen_device_admin_grant_button">اجازت دیں</string>
+    <string name="settings_screen_accessibility_dialog_title">ایکسیسبیلٹی سروس کی اجازت</string>
+    <string name="settings_screen_accessibility_dialog_text">ڈرنکنگ موڈ کو ایپ ان انسٹال کرنے کی کوششوں کی نگرانی کرنے اور غیر فعال ہونے کی صورت میں ڈیوائس ایڈمنسٹریٹر کو دوبارہ فعال کرنے کے لیے ایکسیسبیلٹی سروس کی اجازت بھی درکار ہے۔ اس سے اینٹی ان انسٹال کی خصوصیت موثر رہتی ہے۔ براہ کرم ترتیبات میں ایپ لاک کے لیے ایکسیسبیلٹی سروس کو فعال کریں۔</string>
+    <string name="settings_screen_accessibility_open_settings_button">ترتیبات کھولیں</string>
+    <string name="settings_screen_lock_screen_customization_title">لاک اسکرین کی تخصیص</string>
+    <string name="settings_screen_max_brightness_title">زیادہ سے زیادہ برائٹنیس</string>
+    <string name="settings_screen_max_brightness_desc">وضاحت کے لیے لاک اسکرین کو زیادہ سے زیادہ برائٹنیس پر دکھائیں</string>
+    <string name="settings_screen_biometric_auth_title">بائیومیٹرک تصدیق</string>
+    <string name="settings_screen_biometric_auth_desc">اگر دستیاب ہو تو فنگر پرنٹ یا فیس ان لاک کا استعمال کریں</string>
+    <string name="settings_screen_biometric_auth_unavailable">اس آلے پر بائیومیٹرک تصدیق دستیاب نہیں ہے۔</string>
+    <string name="settings_screen_auto_prompt_biometric_title">بائیومیٹرک کے لیے خودکار درخواست</string>
+    <string name="settings_screen_auto_prompt_biometric_desc">لاک اسکرین پر خود بخود بائیومیٹرک کا اشارہ دکھائیں</string>
+    <string name="settings_screen_app_locking_behavior_title">ایپ لاکنگ کا رویہ</string>
+    <string name="settings_screen_unlock_behavior_title">ان لاک کرنے کا رویہ</string>\n    <string name="settings_screen_unlock_behavior_desc">اگر ان لاک کرنے سے ایپ دوبارہ شروع ہوتی ہے تو اسے غیر فعال کر دیں</string>
+    <string name="settings_screen_unlock_behavior_option_close">لاک اسکرین بند کریں</string>
+    <string name="settings_screen_unlock_behavior_option_launch">لاک اسکرین بند کریں اور ایپ لانچ کریں</string>
+    <string name="settings_screen_auto_unlock_title">خودکار ان لاک</string>
+    <string name="settings_screen_auto_unlock_desc">درست پن درج ہوتے ہی ایپ کو ان لاک کریں</string>
+    <string name="settings_screen_unlock_duration_title">ان لاک کی مدت</string>
+    <string name="settings_screen_unlock_duration_desc">پہلی بار ان لاک کرنے کے بعد ایپس کو ایک مقررہ مدت تک ان لاک رکھیں</string>
+    <string name="settings_screen_unlock_duration_dialog_title">ان لاک کی مدت سیٹ کریں</string>
+    <string name="settings_screen_unlock_duration_dialog_desc">پہلی بار ان لاک کرنے کے بعد ایپس اس مدت تک ان لاک رہیں گی۔ غیر فعال کرنے کے لیے 0 سیکنڈ منتخب کریں۔</string>
+    <string name="settings_screen_unlock_duration_dialog_seconds_suffix">سیکنڈ</string>
+    <string name="settings_screen_security_title">سیکیورٹی</string>
+    <string name="settings_screen_change_pin_title">پن تبدیل کریں</string>
+    <string name="settings_screen_change_pin_desc">اپنا موجودہ پن اپ ڈیٹ کریں</string>
+    <string name="settings_screen_anti_uninstall_title">اینٹی ان انسٹال تحفظ</string>
+    <string name="settings_screen_anti_uninstall_desc">ایپ لاک کے غیر مجاز ان انسٹالیشن کو روکیں</string>
+    <string name="settings_screen_haptic_feedback_title">ہیپٹک فیڈ بیک</string>
+    <string name="settings_screen_haptic_feedback_desc">کیز دبانے پر ہیپٹک فیڈ بیک کو غیر فعال کریں</string>
+    <string name="settings_screen_backend_implementation_title">بیک اینڈ نفاذ</string>
+    <string name="settings_screen_backend_implementation_desc">وہ طریقہ منتخب کریں جو ایپ لاک فور گراؤنڈ ایپس کا پتہ لگانے کے لیے استعمال کرتا ہے</string>
+    <string name="settings_screen_backend_implementation_accessibility_title">ایکسیسبیلٹی سروس</string>
+    <string name="settings_screen_backend_implementation_accessibility_desc">معیاری طریقہ، کچھ آلات پر معمولی تاخیر ہو سکتی ہے۔</string>
+    <string name="settings_screen_backend_implementation_usage_stats_title">استعمال کے اعدادوشمار</string>
+    <string name="settings_screen_backend_implementation_usage_stats_desc">تجرباتی طریقہ، کچھ آلات پر بہتر کام کرتا ہے۔</string>
+    <string name="settings_screen_backend_implementation_shizuku_title">شیزوکو</string>
+    <string name="settings_screen_backend_implementation_shizuku_desc">جدید طریقہ، ADB کے ذریعے شیزوکو سیٹ اپ درکار ہے۔</string>
+    <string name="settings_screen_backend_implementation_shizuku_unavailable">شیزوکو دستیاب نہیں ہے یا اجازت مسترد کر دی گئی ہے۔</string>
+    <string name="settings_screen_backend_implementation_shizuku_experimental_title">شیزوکو تجرباتی خصوصیات</string>
+    <string name="settings_screen_backend_implementation_shizuku_experimental_desc">شیزوکو بیک اینڈ کے لیے تجرباتی خصوصیات کو فعال کریں (مثلاً مخصوص سرگرمیوں کو لاک کرنا)۔ عدم استحکام کا سبب بن سکتا ہے۔</string>
+    <string name="settings_screen_about_title">بارے میں</string>
+    <string name="settings_screen_developer_title">ڈویلپر</string>
+    <string name="settings_screen_developer_name">پرناو پوروار</string>
+    <string name="settings_screen_source_code_title">سورس کوڈ</string>
+    <string name="settings_screen_source_code_desc">گٹ ہب (GitHub) پر سورس کوڈ دیکھیں</string>
+    <string name="text_difficulty_header">سیریس موڈ کی ترتیبات</string>
+    <string name="text_difficulty_body">وہ گیم اور مشکل منتخب کریں جسے ایپس کو ان لاک کرنے کے لیے پاس کرنا ہوگا۔ اسے اتنا مشکل بنائیں کہ آپ نشے کی حالت میں نہ کر سکیں، لیکن ہوش میں کرنا ممکن ہو۔</string>
+
+    <!-- AppLockUtils.kt -->
+    <string name="utils_battery_ignore_toast">براہ کرم ہماری ایپ کو بیٹری آپٹیمائزیشن کو نظر انداز کرنے کی اجازت دیں۔</string>
+    <string name="utils_battery_specific_settings_not_found_toast">مخصوص ترتیبات نہیں مل سکیں۔ براہ کرم ایپ کو بیٹری کی پابندیوں سے ہٹا دیں۔</string>
+    <string name="utils_battery_settings_not_found_toast">بیٹری کی کوئی ترتیبات نہیں کھولی جا سکیں۔</string>
+    <string name="utils_usage_permission_error_log">استعمال کی اجازت چیک کرنے میں غلطی: </string>
+
+    <!-- ShizukuPermissionDialog.kt -->
+    <string name="shizuku_permission_dialog_title">شیزوکو کی اجازت دیں</string>
+    <string name="shizuku_permission_dialog_text_1">آپ نے شیزوکو موڈ فعال کیا ہے، لیکن ایپ کو صحیح طریقے سے کام کرنے کے لیے اضافی اجازتوں کی ضرورت ہے۔</string>
+    <string name="dialog_text_press_grant_permission_to_open_settings">ترتیبات کھولنے اور ضروری اجازتیں دینے کے لیے \'اجازت دیں\' دبائیں۔</string>
+    <string name="grant_permission_button">اجازت دیں</string>
+    <string name="open_settings_button">ترتیبات کھولیں</string>
+
+    <!-- DeviceAdminPermissionDialog.kt -->
+    <string name="device_admin_permission_dialog_title">ڈیوائس ایڈمن کی اجازت درکار ہے</string>
+    <string name="device_admin_permission_dialog_text">آپ نے اینٹی ان انسٹال موڈ فعال کیا ہے، ایپ کی حفاظت کے لیے ڈیوائس ایڈمن کی اجازت درکار ہے۔</string>
+
+    <!-- AntiUninstallAccessibilityPermissionDialog.kt -->
+    <string name="anti_uninstall_accessibility_permission_dialog_title">ایکسیسبیلٹی کی اجازت درکار ہے</string>
+    <string name="anti_uninstall_accessibility_permission_dialog_text">آپ نے اینٹی ان انسٹال موڈ فعال کیا ہے، لیکن اسے لاگو کرنے کے لیے ایپ کو ایکسیسبیلٹی کی اجازت درکار ہے۔</string>
+
+    <!-- AdminPasswordVerificationDialog.kt -->
+    <string name="admin_password_verification_dialog_title">پاس ورڈ کی تصدیق درکار ہے</string>
+    <string name="admin_password_verification_dialog_text">ایڈمن کی اجازتیں غیر فعال کرنے کے لیے براہ کرم اپنا ایپ لاک پاس ورڈ درج کریں</string>
+    <string name="password_label">پاس ورڈ</string>
+    <string name="password_empty_error">پاس ورڈ خالی نہیں ہو سکتا</string>
+    <string name="incorrect_password_error">غلط پاس ورڈ</string>
+    <string name="verify_button">تصدیق کریں</string>
+
+    <!-- AccessibilityServiceGuideDialog.kt -->
+    <string name="accessibility_guide_dialog_title">ایکسیسبیلٹی سروس فعال کریں</string>
+    <string name="accessibility_guide_dialog_text_1">ایپ لاک کو یہ پتہ لگانے کے لیے ایکسیسبیلٹی کی اجازت درکار ہے کہ محفوظ ایپس کب لانچ ہوتی ہیں۔</string>
+    <string name="accessibility_guide_dialog_text_2">براہ کرم ان اقدامات پر عمل کریں:</string>
+    <string name="accessibility_guide_dialog_text_3">
+1. نیچے \'ترتیبات کھولیں\' پر ٹیپ کریں
+
+2. سوئچ کو آن (ON) پر کریں
+
+3. تصدیقی ڈائیلاگ میں \'اجازت دیں\' پر ٹیپ کریں۔
+    </string>
+    <string name="accessibility_guide_open_settings_button">ترتیبات کھولیں</string>
+    <string name="settings_screen_about_and_support_title">بارے میں اور سپورٹ</string>
+    <string name="settings_screen_unlock_duration_summary_minutes">%1$d منٹ</string>
+    <string name="settings_screen_unlock_duration_summary_immediate">فوری لاک کریں</string>
+    <string name="settings_screen_biometric_auth_desc_available">ایپس کو ان لاک کرنے کے لیے فنگر پرنٹ یا فیس ان لاک کا استعمال کریں</string>
+    <string name="settings_screen_biometric_auth_desc_unavailable">بائیومیٹرک تصدیق سیٹ اپ نہیں ہے یا دستیاب نہیں ہے۔</string>
+    <string name="settings_screen_shizuku_permission_granted">شیزوکو کی اجازت مل گئی</string>
+    <string name="settings_screen_shizuku_permission_required_desc">جدید خصوصیات کے لیے شیزوکو کی اجازت درکار ہے۔</string>
+    <string name="settings_screen_shizuku_not_running_toast">شیزوکو نہیں چل رہا ہے</string>
+    <string name="settings_screen_usage_permission_toast">براہ کرم استعمال تک رسائی کی اجازت دیں۔</string>
+    <string name="settings_screen_unlock_duration_dialog_description_new">منتخب کریں کہ پن درج کرنے کے بعد ایپس کتنی دیر تک ان لاک رہنی چاہئیں:</string>
+    <string name="settings_screen_unlock_duration_dialog_option_immediate">فوری لاک کریں</string>
+    <string name="settings_screen_unlock_duration_dialog_option_minute">%1$d منٹ</string>
+    <string name="settings_screen_unlock_duration_dialog_option_hour">1 گھنٹہ</string>
+    <string name="settings_screen_permission_required_dialog_text_1">اینٹی ان انسٹال تحفظ کو فعال کرنے کے لیے، ایپ لاک کو دو اجازتیں درکار ہیں:</string>
+    <string name="settings_screen_permission_required_dialog_text_2">1. ڈیوائس ایڈمنسٹریٹر - ان انسٹال ہونے سے روکتا ہے\n2. ایکسیسبیلٹی سروس - ایپ کے استعمال کی نگرانی کرتی ہے\n\nیہ اجازتیں ایپ کو آپ کی علمی کے بغیر ہٹائے جانے سے بچانے میں مدد کرتی ہیں۔</string>
+    <string name="settings_screen_device_admin_dialog_text_1">ایپ لاک کو ان انسٹال ہونے سے روکنے کے لیے ڈیوائس ایڈمنسٹریٹر کی اجازت درکار ہے۔</string>
+    <string name="settings_screen_device_admin_dialog_text_2">یہ اجازت ایپ کو اجازت دیتی ہے کہ:\n• خود کو ان انسٹال ہونے سے روکے\n• آپ کی ایپ لاک کی ترتیبات کی حفاظت کرے\n\nیہ آپ کے آلے کی عام کارکردگی کو متاثر نہیں کرے گی۔</string>
+    <string name="settings_screen_accessibility_dialog_text_1">ایپ لاک کو ایپ کے استعمال کی نگرانی کے لیے ایکسیسبیلٹی سروس کی اجازت درکار ہے۔</string>
+    <string name="settings_screen_accessibility_dialog_text_2">یہ اجازت ایپ کو اجازت دیتی ہے کہ:\n• ایپس کے کھلنے کا پتہ لگائے\n• ضرورت پڑنے پر لاک اسکرین دکھائے\n• ہموار ایپ تحفظ فراہم کرے</string>
+    <string name="settings_screen_accessibility_dialog_text_3">آپ کی پرائیویسی محفوظ ہے - کوئی ڈیٹا اکٹھا یا شیئر نہیں کیا جاتا。</string>
+    <string name="settings_screen_backend_implementation_shizuku_advanced">جدید</string>
+    <string name="settings_screen_fallback_selection_dialog_title">متبادل طریقہ منتخب کریں</string>
+    <string name="settings_screen_fallback_selection_dialog_desc">بنیادی طریقہ ناکام ہونے کی صورت میں استعمال کرنے کے لیے ایک متبادل طریقہ منتخب کریں:</string>
+    <string name="confirm_button">تصدیق کریں</string>
+    <string name="enable_button">فعال کریں</string>
+    <string name="back_button_cd">واپس</string>
+
+    <string name="accessibility_permission_dialog_message">ڈرنکنگ موڈ ایکسیسبیلٹی سروس کا استعمال یہ معلوم کرنے کے لیے کرتا ہے کہ لاک شدہ ایپ کب کھولی گئی ہے، تاکہ اسے محفوظ بنایا جا سکے۔ یہ سروس ایپ کے صحیح طریقے سے کام کرنے کے لیے ضروری ہے۔</string>
+    <string name="accept">قبول کریں</string>
+    <string name="decline">مسترد کریں</string>
+    <string name="accessibility_permission_declined_message">اس فیچر کو استعمال کرنے کے لیے ایکسیسبیلٹی کی اجازت درکار ہے۔ براہ کرم جاری رکھنے کے لیے اسے ترتیبات میں فعال کریں۔</string>
+</resources>

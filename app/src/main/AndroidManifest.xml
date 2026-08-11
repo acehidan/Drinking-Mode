@@ -40,6 +40,7 @@
         android:roundIcon="@drawable/app_logo"
         android:supportsRtl="true"
         android:theme="@style/Theme.AppLock"
+        android:localeConfig="@xml/locales_config"
         tools:targetApi="33">
 
         <activity

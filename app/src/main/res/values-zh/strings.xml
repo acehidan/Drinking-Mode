@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="app_name">饮酒模式</string>
+    <string name="get_consult">获取咨询</string>
+    <string name="casual_mode_title">这是休闲模式</string>
+    <string name="casual_mode_subtitle">(适合轻度饮酒)</string>
+    <string name="casual_mode_description">派对？与爱的人一起庆祝吧...</string>
+    <string name="change_button">更改</string>
+    <string name="activate_button">激活</string>
+
+    <string name="activated_casual_mode_title">休闲模式已激活。</string>
+    <string name="activated_casual_mode_description">和朋友一起\n尽情畅饮。</string>
+    <string name="locked_button">已锁定</string>
+
+    <string name="serious_mode_title">这是严肃模式。</string>
+    <string name="serious_mode_description">你打算\n独自豪饮吗？</string>
+    <string name="activated_serious_mode_title">严肃模式已激活。</string>
+    <string name="activated_serious_mode_description">喝得痛快，注意安全。</string>
+
+    <string name="settings_title">设置</string>
+    <string name="settings_section_safety">安全</string>
+    <string name="settings_item_change_pin">更改 PIN 码</string>
+    <string name="settings_item_test_difficulty">测试难度</string>
+    <string name="settings_section_account">账户</string>
+    <string name="settings_item_privacy_policy">隐私与政策</string>
+    <string name="settings_item_terms_conditions">条款与条件</string>
+    <string name="settings_item_customer_support">客户支持</string>
+    <string name="settings_section_in_app">应用内</string>
+    <string name="settings_item_languages">语言</string>
+
+    <string name="menu_home">首页</string>
+    <string name="menu_app_list">应用列表</string>
+    <string name="menu_community">社区</string>
+    <string name="menu_coming_soon">敬请期待</string>
+    <string name="menu_settings">设置</string>
+    <string name="menu_header_part1">"酒精带来的自信只是租来的。"</string>
+    <string name="menu_header_part2">真正的自信属于你自己</string>
+    <string name="menu_subtitle">饮酒知识</string>
+
+    <string-array name="motivational_quotes">
+        <item>"超过半数的大学生在醉酒时经历过断片"</item>
+        <item>"感到不适也没关系。向他人寻求帮助是坚强的表现，而非软弱"</item>
+        <item>"有时我们为了寻求共鸣而喝酒。其实真正的交流，哪怕很短，效果也要好得多"</item>
+        <item>"酒精带来的自信只是租来的。真正的自信属于你自己"</item>
+        <item>"过度饮酒会干扰深度睡眠，让第二天的一切都变得更加艰难"</item>
+        <item>"现在喝一杯水是对未来的自己击个掌。说真的，未来的你会感谢现在的你"</item>
+        <item>"你的身体每小时大约只能代谢一份酒精。多出的部分只能排队等待处理"</item>
+        <item>"借酒消愁？你的大脑只是对这种感觉按下了“稍后提醒”，而非将其删除"</item>
+        <item>"情绪低落？酒精是一种抑制剂，实际上它会让明天的孤独感更加沉重"</item>
+        <item>"给朋友发一条简短的信息，比再喝一杯带来的快感更好、更持久"</item>
+    </string-array>
+
+    <string-array name="motivational_quotes_highlights">
+        <item>"断片"</item>
+        <item>"坚强而非软弱"</item>
+        <item>"效果好得多"</item>
+        <item>"真正的自信属于你自己"</item>
+        <item>"第二天更加艰难"</item>
+        <item>"未来的你会感谢你"</item>
+        <item>"排队等待"</item>
+        <item>"而非删除"</item>
+        <item>"明天更加沉重"</item>
+        <item>"给朋友发一条简短的信息"</item>
+    </string-array>
+
+    <string name="device_admin_description">防止未经授权的人员卸载此应用。</string>
+    <string name="accessibility_service_description">允许应用锁检测受保护的应用何时打开并显示密码验证。</string>
+
+    <string name="unlock_to_disable_admin">输入密码以禁用设备管理器权限。</string>
+    <string name="incorrect_pin_try_again">PIN 码错误。请重试。</string>
+    <string name="password_verified_admin">密码已验证，您现在可以禁用设备管理器权限。</string>
+    <string name="choose_app_detection">选择应用检测方法</string>
+    <string name="app_detection_desc">选择您希望应用锁如何检测受保护应用的启动。</string>
+    <string name="notif_perm">通知权限</string>
+    <string name="notif_perm_desc">“饮酒模式”需要通知权限来向您提供信息并确保在后台正常运行。点击“下一步”以授予权限。</string>
+    <string name="notif_perm_granted">在您的 Android 버전上，通知权限已自动授予。</string>
+    <string name="welc_applock">欢迎使用饮酒模式</string>
+    <string name="welcome_desc">一个帮助您照顾好自己的安全空间。让我们开始设置吧</string>
+    <string name="secure_apps">保护您的应用</string>
+    <string name="secure_apps_desc">使用先进的锁定机制保护您的私人应用</string>
+    <string name="display_over_apps">在其他应用上层显示</string>
+    <string name="display_over_apps_desc">“饮酒模式”需要“在其他应用上层显示”的权限以显示锁定界面。点击“下一步”并启用该权限。</string>
+
+    <!-- AppIntroScreen -->
+    <string name="notification_permission_required_desc">应用程序需要通知权限才能正常工作。</string>
+    <string name="shizuku_permission_granted">已授予 Shizuku 权限</string>
+    <string name="shizuku_permission_required_desc">高级功能需要 Shizuku 权限。</string>
+    <string name="allow_display_over_other_apps">请允许应用锁在其他应用上层显示。</string>
+    <string name="disable_battery_optimization_title">禁用电池优化</string>
+    <string name="disable_battery_optimization_desc">为了确保应用锁在后台可靠运行，请为本应用禁用电池优化。点击“下一步”打开设置。</string>
+    <string name="accessibility_service_title">无障碍服务</string>
+    <string name="accessibility_service_card_desc">适用于大多数设备的标准方法。需要无障碍权限。在某些 OEM 设备上可能会有轻微延迟。</string>
+    <string name="usage_stats_title">使用情况统计</string>
+    <string name="usage_stats_card_desc">利用系统使用情况统计的实验性方法。在某些设备上表现更好。</string>
+    <string name="shizuku_service_title">Shizuku 服务</string>
+    <string name="shizuku_service_card_desc">性能更佳、体验更优的高级方法。需要安装 Shizuku 应用并通过 ADB 启用。</string>
+    <string name="can_change_later_in_settings">您稍后可以在设置中更改此项</string>
+    <string name="app_intro_accessibility_desc">
+应用锁需要无障碍服务才能正常工作。
+
+如果您看到“受限设置”消息，请手动前往 设置 > 应用 > 应用锁 > 右上角菜单，然后点击“允许受限设置”。
+
+点击“下一步”启用它。
+    </string>
+    <string name="app_intro_usage_stats_title">使用情况统计权限</string>
+    <string name="app_intro_usage_stats_desc">
+此权限用于检测锁定的应用何时启动。
+
+如果您看到“受限设置”消息，请手动前往 设置 > 应用 > 应用锁 > 右上角菜单，然后点击“允许受限设置”。
+
+点击“下一步”启用它。</string>
+    <string name="app_intro_shizuku_desc">
+Shizuku 提供锁定系统应用等高级功能。
+
+请确保您已安装 Shizuku 并通过 ADB 启用。点击“下一步”授予权限。
+    </string>
+    <string name="app_intro_complete_privacy_title">设置完成！</string>
+    <string name="app_intro_complete_privacy_desc">请记住，这是您的工具，您拥有掌控权</string>
+    <string name="all_permissions_required">需要所有权限才能继续。</string>
+    <string name="next_button">下一步</string>
+    <string name="get_started_button">开始使用</string>
+
+    <!-- New strings for App Selection Page -->
+    <string name="lets_build_safe_zone">让我们建立您的安全区</string>
+    <string name="restrict_apps_description">当“饮酒模式”开启时，您想限制哪些应用？您以后随时可以更改。</string>
+    <string name="for_casual">休闲模式使用</string>
+    <string name="drinking_mode">饮酒中</string>
+    <string name="add_button">添加</string>
+    <string name="most_people_restrict_this_app">大多数人都会限制此应用</string>
+
+    <!-- New strings for Menu -->
+    <string name="menu_header">“超过半数的大学生在醉酒时经历过断片”</string>
+
+    <!-- PasswordOverlayScreen -->
+    <string name="default_app_name">应用</string>
+    <string name="this_app">此应用</string>
+    <string name="unlock_app_title">解锁 %1$s</string>
+    <string name="confirm_biometric_subtitle">确认生物特征以继续</string>
+    <string name="use_pin_button">使用 PIN 码</string>
+    <string name="enter_password_to_continue">输入密码以继续</string>
+    <string name="biometric_authentication_cd">生物特征认证</string>
+
+    <!-- SetPasswordScreen -->
+    <string name="set_pin_to_continue_toast">请设置 PIN 码以继续</string>
+    <string name="authenticate_to_reset_pin_title">验证以重置 PIN 码</string>
+    <string name="use_device_pin_pattern_password_subtitle">使用您的设备 PIN、图案或密码</string>
+    <string name="enter_current_pin_title">输入当前 PIN 码</string>
+    <string name="confirm_pin_title">确认 PIN 码</string>
+    <string name="set_new_pin_title">设置新 PIN 码</string>
+    <string name="create_pin_explanation">请创建一个 PIN 码来保护您锁定的应用。每当您尝试访问锁定的应用时，都需要输入此 PIN 码。</string>
+    <string name="enter_current_pin_label">输入您的当前 PIN 码</string>
+    <string name="confirm_new_pin_label">确认您的新 PIN 码</string>
+    <string name="create_new_pin_label">创建新 PIN 码</string>
+    <string name="tooltip_enter_current_pin">输入当前 PIN 码以继续</string>
+    <string name="tooltip_confirm_pin">请再次输入相同的 PIN 码进行确认</string>
+    <string name="tooltip_create_pin_min_length">创建至少 4 位数的 PIN 码</string>
+    <string name="information_cd">信息</string>
+    <string name="pins_dont_match_error">PIN 码不匹配。请重试。</string>
+    <string name="pin_min_length_error">PIN 码必须至少为 4 位</string>
+    <string name="re_enter_new_pin_confirm_label">重新输入新 PIN 码以确认</string>
+    <string name="reset_using_device_password_button">使用设备密码重置</string>
+    <string name="cancel_button">取消</string>
+    <string name="start_over_button">重新开始</string>
+    <string name="password_set_successfully_toast">密码设置成功</string>
+
+    <!-- MainScreen -->
+    <string name="main_screen_anti_uninstall_log">防卸载已启用</string>
+    <string name="main_screen_shizuku_not_available_toast">Shizuku 不可用。请安装并配置 Shizuku。</string>
+    <string name="main_screen_overlay_permission_dialog_title">需要悬浮窗权限</string>
+    <string name="main_screen_overlay_permission_dialog_text">请在设置中授予应用显示悬浮窗的权限。这是显示锁定界面所必需的。</string>
+    <string name="main_screen_overlay_permission_open_settings_button">打开设置</string>
+    <string name="main_screen_shizuku_manual_permission_toast">请手动授予 Shizuku 权限</string>
+    <string name="main_screen_device_admin_explanation">应用锁需要设备管理器权限以防止被卸载。这不会影响您设备的功能。</string>
+    <string name="main_screen_app_protection_cd">应用保护</string>
+    <string name="main_screen_settings_cd">设置</string>
+    <string name="main_screen_loading_applications_text">正在加载应用...</string>\n    <string name="main_screen_search_apps_placeholder">搜索应用</string>
+    <string name="main_screen_search_cd">搜索</string>
+    <string name="main_screen_empty_search_title">未找到应用</string>
+    <string name="main_screen_empty_search_subtitle">请尝试调整您的搜索内容</string>
+
+    <!-- SettingsScreen -->
+    <string name="settings_screen_title">设置</string>
+    <string name="settings_screen_back_cd">返回</string>
+    <string name="settings_screen_permission_required_dialog_title">需要权限</string>
+    <string name="settings_screen_permission_required_dialog_text">要启用“防卸载”，应用锁需要两项权限：设备管理器和无障碍服务。这些权限对于防止未经授权的卸载并确保护航至关重要。您想继续授予这些权限吗？</string>
+    <string name="settings_screen_permission_required_proceed_button">继续</string>
+    <string name="settings_screen_device_admin_dialog_title">设备管理器权限</string>
+    <string name="settings_screen_device_admin_dialog_text">“饮酒模式”需要设备管理器权限以防止未经授权的卸载。请在接下来的界面中授予此权限。这不会影响您设备的正常功能。</string>
+    <string name="settings_screen_device_admin_grant_button">授予权限</string>
+    <string name="settings_screen_accessibility_dialog_title">无障碍服务权限</string>
+    <string name="settings_screen_accessibility_dialog_text">“饮酒模式”还需要无障碍服务权限来监控应用卸载尝试，并在设备管理器被禁用时重新激活它。这可确保防卸载功能持续有效。请在设置中为应用锁启用无障碍服务。</string>
+    <string name="settings_screen_accessibility_open_settings_button">打开设置</string>
+    <string name="settings_screen_lock_screen_customization_title">锁定界面自定义</string>
+    <string name="settings_screen_max_brightness_title">最大亮度</string>
+    <string name="settings_screen_max_brightness_desc">以最大亮度显示锁定界面，以确保清晰</string>
+    <string name="settings_screen_biometric_auth_title">生物特征认证</string>
+    <string name="settings_screen_biometric_auth_desc">使用指纹或面部解锁（如果可用）</string>
+    <string name="settings_screen_biometric_auth_unavailable">此设备不支持生物特征认证。</string>
+    <string name="settings_screen_auto_prompt_biometric_title">自动提示生物特征</string>
+    <string name="settings_screen_auto_prompt_biometric_desc">在锁定界面自动显示生物特征提示</string>
+    <string name="settings_screen_app_locking_behavior_title">应用锁定行为</string>
+    <string name="settings_screen_unlock_behavior_title">解锁行为</string>
+    <string name="settings_screen_unlock_behavior_desc">如果解锁导致应用重启，请禁用此项</string>
+    <string name="settings_screen_unlock_behavior_option_close">关闭锁定界面</string>
+    <string name="settings_screen_unlock_behavior_option_launch">关闭锁定界面并启动应用</string>
+    <string name="settings_screen_auto_unlock_title">自动解锁</string>
+    <string name="settings_screen_auto_unlock_desc">输入正确的 PIN 码后立即解锁应用</string>
+    <string name="settings_screen_unlock_duration_title">解锁持续时间</string>
+    <string name="settings_screen_unlock_duration_desc">首次解锁后，在设定时间内保持应用解锁状态</string>
+    <string name="settings_screen_unlock_duration_dialog_title">设置解锁持续时间</string>
+    <string name="settings_screen_unlock_duration_dialog_desc">首次解锁后，应用将在该时间段内保持解锁状态。选择 0 秒以禁用。</string>
+    <string name="settings_screen_unlock_duration_dialog_seconds_suffix">秒</string>
+    <string name="settings_screen_security_title">安全</string>
+    <string name="settings_screen_change_pin_title">更改 PIN 码</string>
+    <string name="settings_screen_change_pin_desc">更新您当前的 PIN 码</string>
+    <string name="settings_screen_anti_uninstall_title">防卸载保护</string>
+    <string name="settings_screen_anti_uninstall_desc">防止应用锁被未经授权卸载</string>
+    <string name="settings_screen_haptic_feedback_title">触感反馈</string>
+    <string name="settings_screen_haptic_feedback_desc">禁用按键时的触感反馈</string>
+    <string name="settings_screen_backend_implementation_title">后端实现</string>
+    <string name="settings_screen_backend_implementation_desc">选择应用锁用于检测前台应用的方法</string>
+    <string name="settings_screen_backend_implementation_accessibility_title">无障碍服务</string>
+    <string name="settings_screen_backend_implementation_accessibility_desc">标准方法，在某些 OEM 设备上可能会有轻微延迟。</string>
+    <string name="settings_screen_backend_implementation_usage_stats_title">使用情况统计</string>
+    <string name="settings_screen_backend_implementation_usage_stats_desc">实验性方法，在某些设备上表现更好。</string>
+    <string name="settings_screen_backend_implementation_shizuku_title">Shizuku</string>
+    <string name="settings_screen_backend_implementation_shizuku_desc">高级方法，需要通过 ADB 设置 Shizuku。</string>
+    <string name="settings_screen_backend_implementation_shizuku_unavailable">Shizuku 不可用或权限被拒绝。</string>
+    <string name="settings_screen_backend_implementation_shizuku_experimental_title">Shizuku 实验性功能</string>
+    <string name="settings_screen_backend_implementation_shizuku_experimental_desc">启用 Shizuku 后端的实验性功能（例如锁定特定活动）。可能会导致不稳定。</string>
+    <string name="settings_screen_about_title">关于</string>
+    <string name="settings_screen_developer_title">开发者</string>
+    <string name="settings_screen_developer_name">Pranav Purwar</string>
+    <string name="settings_screen_source_code_title">源代码</string>
+    <string name="settings_screen_source_code_desc">在 GitHub 上查看源代码</string>
+    <string name="text_difficulty_header">严肃模式设置</string>
+    <string name="text_difficulty_body">选择解锁应用所需的测试游戏及难度。设置得足够难，以阻止醉酒后的你，但也要确保清醒时能够通过。</string>
+
+    <!-- AppLockUtils.kt -->
+    <string name="utils_battery_ignore_toast">请允许应用忽略电池优化。</string>
+    <string name="utils_battery_specific_settings_not_found_toast">未能找到特定设置。请将应用从电池限制名单中移除。</string>
+    <string name="utils_battery_settings_not_found_toast">无法打开任何电池设置。</string>
+    <string name="utils_usage_permission_error_log">检查使用权限时出错：</string>
+
+    <!-- ShizukuPermissionDialog.kt -->
+    <string name="shizuku_permission_dialog_title">授予 Shizuku 权限</string>
+    <string name="shizuku_permission_dialog_text_1">您已启用 Shizuku 模式，但应用需要额外权限才能正常工作。</string>
+    <string name="dialog_text_press_grant_permission_to_open_settings">点击“授予权限”以打开设置并授予必要权限。</string>
+    <string name="grant_permission_button">授予权限</string>
+    <string name="open_settings_button">打开设置</string>
+
+    <!-- DeviceAdminPermissionDialog.kt -->
+    <string name="device_admin_permission_dialog_title">需要设备管理器权限</string>
+    <string name="device_admin_permission_dialog_text">您已启用防卸载模式，这需要设备管理器权限来保护应用。</string>
+
+    <!-- AntiUninstallAccessibilityPermissionDialog.kt -->
+    <string name="anti_uninstall_accessibility_permission_dialog_title">需要无障碍权限</string>
+    <string name="anti_uninstall_accessibility_permission_dialog_text">您已启用防卸载模式，但应用需要无障碍权限才能强制执行。</string>
+
+    <!-- AdminPasswordVerificationDialog.kt -->
+    <string name="admin_password_verification_dialog_title">需要密码验证</string>
+    <string name="admin_password_verification_dialog_text">请输入应用锁密码以禁用管理员权限</string>
+    <string name="password_label">密码</string>
+    <string name="password_empty_error">密码不能为空</string>
+    <string name="incorrect_password_error">密码不正确</string>
+    <string name="verify_button">验证</string>
+
+    <!-- AccessibilityServiceGuideDialog.kt -->
+    <string name="accessibility_guide_dialog_title">启用无障碍服务</string>
+    <string name="accessibility_guide_dialog_text_1">应用锁需要无障碍权限来检测受保护的应用何时启动。</string>
+    <string name="accessibility_guide_dialog_text_2">请按照以下步骤操作：</string>
+    <string name="accessibility_guide_dialog_text_3">
+1. 点击下方的“打开设置”
+
+2. 将开关切换至“开启”
+
+3. 在确认对话框中点击“允许”。
+    </string>
+    <string name="accessibility_guide_open_settings_button">打开设置</string>
+    <string name="settings_screen_about_and_support_title">关于与支持</string>
+    <string name="settings_screen_unlock_duration_summary_minutes">%1$d 分钟</string>
+    <string name="settings_screen_unlock_duration_summary_immediate">立即锁定</string>
+    <string name="settings_screen_biometric_auth_desc_available">使用指纹或面部解锁来解锁应用</string>
+    <string name="settings_screen_biometric_auth_desc_unavailable">生物特征认证未设置或不可用。</string>
+    <string name="settings_screen_shizuku_permission_granted">已授予 Shizuku 权限</string>
+    <string name="settings_screen_shizuku_permission_required_desc">高级功能需要 Shizuku 权限。</string>
+    <string name="settings_screen_shizuku_not_running_toast">Shizuku 未运行</string>
+    <string name="settings_screen_usage_permission_toast">请授予使用情况访问权限。</string>
+    <string name="settings_screen_unlock_duration_dialog_description_new">选择输入 PIN 码后应用保持解锁状态的时间：</string>
+    <string name="settings_screen_unlock_duration_dialog_option_immediate">立即锁定</string>
+    <string name="settings_screen_unlock_duration_dialog_option_minute">%1$d 分钟</string>
+    <string name="settings_screen_unlock_duration_dialog_option_hour">1 小时</string>
+    <string name="settings_screen_permission_required_dialog_text_1">要启用防卸载保护，应用锁需要两项权限：</string>
+    <string name="settings_screen_permission_required_dialog_text_2">1. 设备管理器 - 防止卸载\n2. 无障碍服务 - 监控应用使用情况\n\n这些权限有助于防止应用在您不知情的情况下被删除。</string>
+    <string name="settings_screen_device_admin_dialog_text_1">应用锁需要设备管理器权限以防止卸载。</string>
+    <string name="settings_screen_device_admin_dialog_text_2">此权限允许应用：\n• 防止自身被卸载\n• 保护您的应用锁设置\n\n这不会影响您设备的正常功能。</string>
+    <string name="settings_screen_accessibility_dialog_text_1">应用锁需要无障碍服务权限来监控应用使用情况。</string>
+    <string name="settings_screen_accessibility_dialog_text_2">此权限允许应用：\n• 检测应用何时打开\n• 在需要时显示锁定界面\n• 提供无缝的应用保护</string>
+    <string name="settings_screen_accessibility_dialog_text_3">您的隐私受到保护 - 不会收集或共享任何数据。</string>
+    <string name="settings_screen_backend_implementation_shizuku_advanced">高级</string>
+    <string name="settings_screen_fallback_selection_dialog_title">选择备用方法</string>
+    <string name="settings_screen_fallback_selection_dialog_desc">选择当主要方法失败时使用的备用方法：</string>
+    <string name="confirm_button">确认</string>
+    <string name="enable_button">启用</string>
+    <string name="back_button_cd">返回</string>
+
+    <string name="accessibility_permission_dialog_message">“饮酒模式”使用无障碍服务来检测锁定的应用何时打开，以便对其进行保护。此服务对于应用的正常运行至关重要。</string>
+    <string name="accept">接受</string>
+    <string name="decline">拒绝</string>
+    <string name="accessibility_permission_declined_message">使用此功能需要无障碍权限。请在设置中启用它以继续。</string>
+</resources>

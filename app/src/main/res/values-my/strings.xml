@@ -1,16 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Drinking Mode</string>
-    <string name="get_consult">တိုင်ပင်ဆွေးနွေးရန်</string>
-    <string name="casual_mode_title">ဒါက Casual Mode ဖြစ်ပါတယ်။</string>
+    <string name="app_name">Sober Shield</string>
+    <string name="get_consult">ကျွမ်းကျင်သူနဲ့ တိုင်ပင်မယ်</string>
+    <string name="casual_mode_title">Casual Mode</string>
     <string name="casual_mode_subtitle">(ပေါ့ပေါ့ပါးပါး)</string>
-    <string name="casual_mode_description">ပါတီပွဲလား။ သင်ချစ်ခင်ရသူတွေနဲ့ ပျော်ရွှင်စွာ ဆင်နွှဲလိုက်ပါ။</string>
+    <string name="casual_mode_description">သူငယ်ချင်းတွေနဲ့ပဲသောက်သောက်\nတစ်ယောက်ထဲပဲသောက်သောက် စိတ်ချရတဲ့\nအနေအထားတစ်ခုအထိပဲ သောက်ပါ။\nအလွန်အကျွံမသောက်ပါနဲ့</string>
     <string name="change_button">ပြောင်းမည်</string>
     <string name="activate_button">Activate</string>
 
     <string name="activated_casual_mode_title">Casual Mode ကို ဖွင့်လိုက်ပါပြီ။</string>
     <string name="activated_casual_mode_description">သူငယ်ချင်းတွေနဲ့ ပျော်ပျော်ရွှင်ရွှင်သောက်လိုက်ပါ။</string>
     <string name="locked_button">လော့ခ်ချထားသည်</string>
+    <string name="drinking_knowledge_label">Drinking Knowledge</string>
+    <string name="deactivate_casual_button">Casual Mode ပိတ်မယ်</string>
+    <string name="deactivate_serious_button">Serious Mode ပိတ်မယ်</string>
+    <string name="cannot_switch_mode_active">မုဒ်ဖွင့်ထားစဉ် အခြားမုဒ်သို့ ပြောင်းလဲ၍မရပါ</string>
 
     <string name="serious_mode_title">ဒါက Serious Mode ဖြစ်ပါတယ်။</string>
     <string name="serious_mode_description">တစ်ယောက်တည်း အများကြီးသောက်တော့မှာလား။</string>
