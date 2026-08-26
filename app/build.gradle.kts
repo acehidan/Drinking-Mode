@@ -8,13 +8,13 @@ plugins {
 }
 
 android {
-    namespace = "dev.tnt.drinkingmood"
+    namespace = "dev.tnt.sober"
     // Builds with Canary Preview won't work on non-Canary devices
     // compileSdkPreview = "CANARY"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "dev.tnt.drinkingmood"
+        applicationId = "dev.tnt.sober"
         minSdk = 26
         targetSdk = 36
         // targetSdkPreview = "CANARY"

@@ -7,6 +7,10 @@
     <string name="casual_mode_description">پارٹی؟ اپنے پیاروں کے ساتھ جشن منائیں..</string>
     <string name="change_button">تبدیل کریں</string>
     <string name="activate_button">فعال کریں</string>
+    <string name="activate_casual_button">کیژول موڈ فعال کریں</string>
+    <string name="activate_serious_button">سیریس موڈ فعال کریں</string>
+    <string name="deactivate_casual_button">کیژول موڈ غیر فعال کریں</string>
+    <string name="deactivate_serious_button">سیریس موڈ غیر فعال کریں</string>
 
     <string name="activated_casual_mode_title">کیژول موڈ فعال کر دیا گیا۔</string>
     <string name="activated_casual_mode_description">اپنے دوستوں کے ساتھ\nپینے کا لطف اٹھائیں۔</string>
@@ -74,7 +78,7 @@
     <string name="notif_perm">نوٹیفکیشن کی اجازت</string>
     <string name="notif_perm_desc">ڈرنکنگ موڈ کو آپ کو باخبر رکھنے اور بیک گراؤنڈ میں صحیح طریقے سے کام جاری رکھنے کے لیے نوٹیفکیشن دکھانے کی اجازت درکار ہے۔ اجازت دینے کے لیے \'اگلا\' پر ٹیپ کریں۔</string>
     <string name="notif_perm_granted">آپ کے اینڈرائیڈ ورژن پر نوٹیفکیشن کی اجازت خود بخود مل جاتی ہے۔</string>
-    <string name="welc_applock">ڈرنکنگ موڈ میں خوش آمدید</string>
+    <string name="welc_applock">Sober Shield میں خوش آمدید</string>
     <string name="welcome_desc">آپ کی اپنی دیکھ بھال میں مدد کرنے کے لیے ایک محفوظ جگہ۔ آئیے سیٹ اپ شروع کرتے ہیں</string>
     <string name="secure_apps">اپنی ایپس کو محفوظ بنائیں</string>
     <string name="secure_apps_desc">ایڈوانس لاکنگ میکانزم کے ساتھ اپنی نجی ایپس کو محفوظ رکھیں</string>

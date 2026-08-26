@@ -6,7 +6,11 @@
     <string name="casual_mode_subtitle">(适合轻度饮酒)</string>
     <string name="casual_mode_description">派对？与爱的人一起庆祝吧...</string>
     <string name="change_button">更改</string>
-    <string name="activate_button">激活</string>
+    <string name="activate_button">开启</string>
+    <string name="activate_casual_button">开启休闲模式</string>
+    <string name="activate_serious_button">开启严肃模式</string>
+    <string name="deactivate_casual_button">关闭休闲模式</string>
+    <string name="deactivate_serious_button">关闭严肃模式</string>
 
     <string name="activated_casual_mode_title">休闲模式已激活。</string>
     <string name="activated_casual_mode_description">和朋友一起\n尽情畅饮。</string>
@@ -74,7 +78,7 @@
     <string name="notif_perm">通知权限</string>
     <string name="notif_perm_desc">“饮酒模式”需要通知权限来向您提供信息并确保在后台正常运行。点击“下一步”以授予权限。</string>
     <string name="notif_perm_granted">在您的 Android 버전上，通知权限已自动授予。</string>
-    <string name="welc_applock">欢迎使用饮酒模式</string>
+    <string name="welc_applock">欢迎使用 Sober Shield</string>
     <string name="welcome_desc">一个帮助您照顾好自己的安全空间。让我们开始设置吧</string>
     <string name="secure_apps">保护您的应用</string>
     <string name="secure_apps_desc">使用先进的锁定机制保护您的私人应用</string>

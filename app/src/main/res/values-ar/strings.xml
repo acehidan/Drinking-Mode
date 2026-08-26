@@ -7,6 +7,10 @@
     <string name="casual_mode_description">حفلة؟ احتفل مع أحبائك..</string>
     <string name="change_button">تغيير</string>
     <string name="activate_button">تفعيل</string>
+    <string name="activate_casual_button">تفعيل الوضع العادي</string>
+    <string name="activate_serious_button">تفعيل الوضع الجدي</string>
+    <string name="deactivate_casual_button">إلغاء تفعيل الوضع العادي</string>
+    <string name="deactivate_serious_button">إلغاء تفعيل الوضع الجدي</string>
 
     <string name="activated_casual_mode_title">تم تفعيل الوضع العادي.</string>
     <string name="activated_casual_mode_description">استمتع بوقتك\nمع أصدقائك.</string>
@@ -74,7 +78,7 @@
     <string name="notif_perm">إذن الإشعارات</string>
     <string name="notif_perm_desc">يحتاج Drinking Mode إلى إذن لعرض الإشعارات لإبقائك على اطلاع وللعمل في الخلفية بشكل صحيح. اضغط على \'التالي\' لمنح الإذن.</string>
     <string name="notif_perm_granted">تم منح إذن الإشعارات تلقائياً في إصدار أندرويد الخاص بك.</string>
-    <string name="welc_applock">مرحباً بك في Drinking Mode</string>
+    <string name="welc_applock">مرحباً بك في Sober Shield</string>
     <string name="welcome_desc">مساحة آمنة لمساعدتك في الاعتناء بنفسك. لنبدأ الإعداد</string>
     <string name="secure_apps">تأمين تطبيقاتك</string>
     <string name="secure_apps_desc">حافظ على حماية تطبيقاتك الخاصة باستخدام آليات قفل متقدمة</string>

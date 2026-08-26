@@ -6,7 +6,9 @@
     <string name="casual_mode_subtitle">(ပေါ့ပေါ့ပါးပါး)</string>
     <string name="casual_mode_description">သူငယ်ချင်းတွေနဲ့ပဲသောက်သောက်\nတစ်ယောက်ထဲပဲသောက်သောက် စိတ်ချရတဲ့\nအနေအထားတစ်ခုအထိပဲ သောက်ပါ။\nအလွန်အကျွံမသောက်ပါနဲ့</string>
     <string name="change_button">ပြောင်းမည်</string>
-    <string name="activate_button">Activate</string>
+    <string name="activate_button">ဖွင့်မည်</string>
+    <string name="activate_casual_button">Casual Mode ဖွင့်မယ်</string>
+    <string name="activate_serious_button">Serious Mode ဖွင့်မယ်</string>
 
     <string name="activated_casual_mode_title">Casual Mode ကို ဖွင့်လိုက်ပါပြီ။</string>
     <string name="activated_casual_mode_description">သူငယ်ချင်းတွေနဲ့ ပျော်ပျော်ရွှင်ရွှင်သောက်လိုက်ပါ။</string>

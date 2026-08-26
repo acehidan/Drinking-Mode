@@ -7,6 +7,10 @@
     <string name="casual_mode_description">파티? 사랑하는 사람들과 축하하세요.</string>
     <string name="change_button">변경</string>
     <string name="activate_button">활성화</string>
+    <string name="activate_casual_button">캐주얼 모드 켜기</string>
+    <string name="activate_serious_button">진지한 모드 켜기</string>
+    <string name="deactivate_casual_button">캐주얼 모드 끄기</string>
+    <string name="deactivate_serious_button">진지한 모드 끄기</string>
 
     <string name="activated_casual_mode_title">캐주얼 모드가 활성화되었습니다.</string>
     <string name="activated_casual_mode_description">친구들과 즐겁게 마시세요.</string>
@@ -74,7 +78,7 @@
     <string name="notif_perm">알림 권한</string>
     <string name="notif_perm_desc">음주 모드는 정보를 유지하고 백그라운드에서 제대로 실행되기 위해 알림을 표시할 권한이 필요합니다. \'다음\'을 눌러 권한을 허용하세요.</string>
     <string name="notif_perm_granted">사용 중인 Android 버전에서 알림 권한이 자동으로 부여되었습니다.</string>
-    <string name="welc_applock">음주 모드에 오신 것을 환영합니다</string>
+    <string name="welc_applock">Sober Shield에 오신 것을 환영합니다</string>
     <string name="welcome_desc">자신을 돌볼 수 있는 안전한 공간입니다. 설정을 시작하겠습니다.</string>
     <string name="secure_apps">앱 보호</string>
     <string name="secure_apps_desc">고급 잠금 메커니즘으로 개인 앱을 보호하세요.</string>

@@ -7,6 +7,8 @@
     <string name="casual_mode_description">Party? Celebrate with your loved ones..</string>
     <string name="change_button">Change</string>
     <string name="activate_button">Activate</string>
+    <string name="activate_casual_button">Activate Casual Mode</string>
+    <string name="activate_serious_button">Activate Serious Mode</string>
 
     <string name="activated_casual_mode_title">Casual Mode Activated.</string>
     <string name="activated_casual_mode_description">Have Fun Drinking\nwith your friends.</string>
@@ -78,7 +80,7 @@
     <string name="notif_perm">Notification Permission</string>
     <string name="notif_perm_desc">Drinking Mood needs permission to show notifications to keep you informed and keep running in background properly. Tap \'Next\' to grant permission.</string>
     <string name="notif_perm_granted">Notification permission is automatically granted on your Android version.</string>
-    <string name="welc_applock">Welcome to Drinking Mode</string>
+    <string name="welc_applock">Welcome to Sober Shield</string>
     <string name="welcome_desc">A safe space to help you look out for yourself. Let get you set up</string>
     <string name="secure_apps">Secure Your Apps</string>
     <string name="secure_apps_desc">Keep your private apps protected with advanced locking mechanisms</string>
